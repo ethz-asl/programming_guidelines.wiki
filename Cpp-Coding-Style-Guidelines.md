@@ -410,12 +410,7 @@ int& y;   // NOT: int &y;
 ```
 The pointer-ness or reference-ness of a variable is a property of the type rather than the name. C-programmers often use the alternative approach, while in C++ it has become more common to follow this recommendation.
 
-###52. Test of a pointer should use the C++11 nullptr type or implicit conversion to it instead of comparing against NULL / 0.
-```c++
-if (data != nullptr)  // NOT: if (data == NULL)
-if(data) //NOT: if (data == 0)
-```
-###53. Implicit test for 0 should not be used other than for boolean variables.
+###55. Implicit test for 0 should not be used other than for boolean variables.
 ```c++
 if (nLines != 0)  // NOT: if (nLines)
 if (value != 0.0) // NOT: if (value)
@@ -423,18 +418,18 @@ if (value != 0.0) // NOT: if (value)
 It is not necessarily defined by the C++ standard that ints and floats 0 are implemented as binary 0. Also, by using an explicit test the statement gives an immediate clue of the type being tested.
 It is common also to suggest that pointers shouldn't test implicitly for 0 either, i.e. if (line == 0) instead of if (line). The latter is regarded so common in C/C++ however that it can be used.
 
-###54. Variables should be declared in the smallest scope possible.
+###56. Variables should be declared in the smallest scope possible.
 Keeping the operations on a variable within a small scope, it is easier to control the effects and side effects of the variable.
 ##5.3 Loops
 
-###55. Only loop control statements must be included in the for() construction.
+###57. Only loop control statements must be included in the for() construction.
 ```c++
 sum = 0;                       // NOT: for (i = 0, sum = 0; i < 100; i++)
 for (i = 0; i < 100; i++)                sum += value[i];
   sum += value[i];
 ```
 Increase maintainability and readability. Make a clear distinction of what controls and what is contained in the loop.
-###56. Loop variables should be initialized immediately before the loop.
+###58. Loop variables should be initialized immediately before the loop.
 ```c++
 isDone = false;           // NOT: bool isDone = false;
 while (!isDone) {         //      :
@@ -442,12 +437,10 @@ while (!isDone) {         //      :
 }                         //        :
                           //      }
 ```
-###57. do-while loops can be avoided.
+###59. do-while loops can be avoided.
 do-while loops are less readable than ordinary while loops and for loops since the conditional is at the bottom of the loop. The reader must scan the entire loop in order to understand the scope of the loop.
 In addition, do-while loops are not needed. Any do-while loop can easily be rewritten into a while loop or a for loop. Reducing the number of constructs used enhance readbility.
 
-###58. The use of break and continue in loops should be avoided.
-These statements should only be used if they give higher readability than their structured counterparts.
 ###60. The form while(true) should be used for infinite loops.
 ```c++
 while (true) {
@@ -491,10 +484,14 @@ else {
 }
 ```
 Makes sure that the exceptions don't obscure the normal path of execution. This is important for both the readability and performance.
-###63. The conditional should be put on a separate line.
+###63. The conditional should be put on a separate line. While not being necessary, the use of curly brackets around the statement is encouraged.
 ```c++
 if (isDone)       // NOT: if (isDone) doCleanup();
   doCleanup();
+
+if (isDone){       // NOT: if (isDone) doCleanup();
+  doCleanup();
+}
 ```
 This is for debugging purposes. When writing on a single line, it is not apparent whether the test is really true or not.
 64. Executable statements in conditionals must be avoided.
@@ -541,18 +538,22 @@ int getValue()   // NOT: getValue()
 If not exlicitly listed, C++ implies int return value for functions. A programmer must never rely on this feature, since this might be confusing for programmers not aware of this artifact.
 ###69. goto should not be used.
 Goto statements violate the idea of structured code. Only in some very few cases (for instance breaking out of deeply nested structures) should goto be considered, and only if the alternative structured counterpart is proven to be less readable.
-###70. "0" should be used instead of "NULL".
-NULL is part of the standard C library, but is made obsolete in C++.
+###70. Test of a pointer should use the C++11 nullptr type or implicit conversion to it instead of comparing against NULL / 0.
+```c++
+if (data != nullptr)  // NOT: if (data == NULL)
+if(data) //NOT: if (data == 0)
+```
 #6 Layout and Comments
 
-##6.1 Layout
+##6.1 Auto Formatting of Indentiations
+A discussion about the code formatter can be found here: [Formatter](https://github.com/ethz-asl/programming_styleguide/issues/8)
 
 ###71. Basic indentation should be 2.
 ```c++
 for (i = 0; i < nElements; i++)
   a[i] = 0;
 ```
-Indentation of 1 is too small to emphasize the logical layout of the code. Indentation larger than 4 makes deeply nested code difficult to read and increases the chance that the lines must be split. Choosing between indentation of 2, 3 and 4,  2 and 4 are the more common, and 2 chosen to reduce the chance of splitting code lines.
+Indentation of 1 is too small to emphasize the logical layout of the code. Indentation larger than 4 makes deeply nested code difficult to read and increases the chance that the lines must be split. 
 ###72. Block layout should be as illustrated in example 1 below (recommended) or example 2, and must not be as shown in example 3 [4]. Function and class blocks must use the block layout of example 2.
 ```c++
 while (!done) {
@@ -560,18 +561,8 @@ while (!done) {
   done = moreToDo();
 }
 
-while (!done)
-{
-  doSomething();
-  done = moreToDo();
-}
-while (!done)
-  {
-    doSomething();
-    done = moreToDo();
-  }
 ```
-Example 3 introduces an extra indentation level which doesn't emphasize the logical structure of the code as clearly as examples 1 and 2.
+
 ###73. The class declarations should have the following form:
 ```c++
 class SomeClass : public BaseClass
@@ -674,7 +665,7 @@ switch (condition) {
     break;
 }
 ```
-Note that each case keyword is indented relative to the switch statement as a whole. This makes the entire switch statement stand out. Note also the extra space before the : character. The explicit Fallthrough comment should be included whenever there is a case statement without a break statement. Leaving the break out is a common error, and it must be made clear that it is intentional when it is not there.
+Note that each case keyword is indented relative to the switch statement as a whole. This makes the entire switch statement stand out. Note also the extra space before the : character. The explicit **Fallthrough** comment should be included whenever there is a case statement without a break statement. Leaving the break out is a common error, and it must be made clear that it is intentional when it is not there.
 ###81. A try-catch statement should have the following form:
 ```c++
 try {
@@ -706,7 +697,7 @@ MyClass::myMethod(void)
 }
 ```
 This makes it easier to spot function names within a file since they all start in the first column.
-##6.2 White Space
+##6.2 Auto Formatter White Space
 
 ###84.
 - Conventional operators should be surrounded by a space character. 
@@ -795,14 +786,6 @@ In an international environment English is the preferred language.
 Since multilevel C-commenting is not supported, using // comments ensure that it is always possible to comment out entire sections of a file using /* */ for debugging purposes etc.
 There should be a space between the "//" and the actual comment, and comments should always start with an upper case letter and end with a period.
 
-##93. Comments should be included relative to their position in the code. [1]
-```c++
-while (true) {       // NOT:  while (true) { 
-  // Do something             // Do something
-  something();                  something();
-}                             }
-```
-This is to avoid that the comments break the logical structure of the program.
 94. Class and method header comments should follow the JavaDoc conventions.
 Regarding standardized class and method documentation the Java development community is more mature than the C/C++ one. This is due to the standard automatic Javadoc tool that is part of the development kit and that help producing high quality hypertext documentation from these comments.
 There are Javadoc-like tools available also for C++. These follows the same tagging syntax as Javadoc. See for instance Doc++ or Doxygen.
