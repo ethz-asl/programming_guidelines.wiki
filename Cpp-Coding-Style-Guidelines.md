@@ -10,7 +10,6 @@ Edits &copy; Paul Furgale, Hannes Sommer, Simon Lynen 2013
 This document lists C++ coding recommendations common in the C++ development community.
 
 The recommendations are based on established standards collected from a number of sources, individual experience, local requirements/needs, as well as suggestions given in [1] - [4].
-#4
 
 There are several reasons for introducing a new guideline rather than just referring to the ones above. The main reason is that these guides are far too general in their scope and that more specific rules (especially naming rules) need to be established. Also, the present guide has an annotated form that makes it far easier to use during project code reviews than most other existing guidelines. In addition, programming recommendations generally tend to mix style issues with language technical issues in a somewhat confusing manner. The present document does not contain any C++ technical recommendations at all, but focuses mainly on programming style. For guidelines on C++ programming style refer to the C++ Programming Practice Guidelines.
 
@@ -61,12 +60,27 @@ MAX_ITERATIONS, COLOR_RED, PI
 ```
 Common practice in the C++ development community. In general, the use of such constants should be minimized. In many cases implementing the value as a method is a better choice:
 ```c++
-  int getMaxIterations() // NOT: MAX_ITERATIONS = 25
+  int getMaxIterations() // NOT #define MAX_ITERATIONS 25
   {
     return 25;
   }
 ```
 This form is both easier to read, and it ensures a unified interface towards class values.
+
+In cases where the value is needed as a constant expression two possibilities are encourages:
+```c++
+  constexpr int getMaxIterations() // NOT #define MAX_ITERATIONS 25
+  {
+    return 25;
+  }
+```
+Or defining an enum:
+```c++
+  enum MyConstants 
+  {
+    MAX_ITERATIONS = 25, 
+  }
+```
 
 ### 6. Names representing methods or functions must be verbs and written in mixed case starting with lower case.
 ```c++
