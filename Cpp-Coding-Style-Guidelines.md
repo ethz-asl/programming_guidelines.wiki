@@ -1,8 +1,10 @@
 Forked from http://geosoft.no/development/cppstyle.html on July 5, 2012
 Version 4.9, January 2011
+
 Merged with the Google style-guide http://google-styleguide.googlecode.com/svn/trunk/cppguide.xml on May 6, 2013
 
 Geotechnical Software Services &copy; 1996 - 2011
+
 Google Inc Revision 3.245  &copy; 2013
 
 Edits &copy; Paul Furgale, Hannes Sommer, Simon Lynen 2013
@@ -100,12 +102,15 @@ typedef boost::shared_ptr<aslam::Camera> CameraPtr; //NOT: Camera_ptr
 ```
 Using the same naming convention as for types allows easier exchange in cases where a typename is replaced by an actual type later. [Discussion](https://github.com/ethz-asl/programming_styleguide/issues/2).
 
-### 9. Names representing template types should a single letter in case there are few arguments and their meaning is clear. Otherwise the arguments should be prefixed by the argument type and contain a mixed-case word describing the meaning of the argument.
+### 9. Names representing template parameters should a single letter in case there are few arguments and their meaning is clear. Otherwise the parameters should be prefixed by the parameter type and contain a mixed-case word describing the meaning of the parameter.
+While their use is exchangeable for template parameters, typename should be prefered to class as template parameter specifier. 
+
 ```c++
 template<typename T> ...
 template<int I_ROWS, bool B_RowMajor, typename F_SortingFunctor, typename T_ValueType> ...
 ```
 Common practice in the C++ development community. This makes template names stand out relative to all other names used. [Discussion](https://github.com/ethz-asl/programming_styleguide/issues/3)
+
 ### 9. Abbreviations and acronyms must not be uppercase when used as name [4].
 ```c++
 exportHtmlSource(); // NOT: exportHTMLSource();
@@ -135,6 +140,7 @@ A side effect of the underscore naming convention is that it nicely resolves the
 An issue is whether the underscore should be added as a prefix or as a suffix. Both practices are commonly used, but the latter is recommended because it seem to best preserve the readability of the name.
 
 It should be noted that scope identification in variables has been a controversial issue for quite some time. It seems, though, that this practice now is gaining acceptance and that it is becoming more and more common as a convention in the professional development community.
+[Discussion](https://github.com/ethz-asl/programming_styleguide/issues/4)
 
 ### 13. Generic variables should have the same name as their type.
 ```c++
@@ -176,6 +182,8 @@ matrix.getElement(2, 4);
 matrix.setElement(2, 4, value);
 ```
 Common practice in the C++ development community. In Java this convention has become more or less standard.
+[Discussion about how to handle references](https://github.com/ethz-asl/programming_styleguide/issues/5)
+
 ###18. The term compute can be used in methods where something is computed.
 ```c++
 valueSet->computeAverage();
