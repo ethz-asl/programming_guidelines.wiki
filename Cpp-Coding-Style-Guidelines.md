@@ -190,24 +190,6 @@ valueSet->computeAverage();
 matrix->computeInverse()
 ```
 Give the reader the immediate clue that this is a potentially time-consuming operation, and if used repeatedly, he might consider caching the result. Consistent use of the term enhances readability.
-###19. The term find can be used in methods where something is looked up.
-```c++
-vertex.findNearestVertex();
-
-matrix.findMinElement();
-```
-Give the reader the immediate clue that this is a simple look up method with a minimum of computations involved. Consistent use of the term enhances readability.
-###20. The term initialize can be used where an object or a concept is established.
-```c++
-printer.initializeFontSet();
-```
-The american initialize should be preferred over the English initialise. Abbreviation init should be avoided.
-###21. Variables representing GUI components should be suffixed by the component type name.
-```c++
-mainWindow, propertiesDialog, widthScale, loginText,
-leftScrollbar, mainForm, fileMenu, minLabel, exitButton, yesToggle
-```
-Enhances readability since the name gives the user an immediate clue of the type of the variable and thereby the objects resources.
 ##22. Plural form should be used on names representing a collection of objects.
 ```c++
 vector<Point>  points;
@@ -218,7 +200,6 @@ Enhances readability since the name gives the user an immediate clue of the type
 ```c++
 nPoints, nLines
 ```
-The notation is taken from mathematics where it is an established convention for indicating a number of objects.
 ###24.The suffix No should be used for variables representing an entity number.
 ```c++
 tableNo, employeeNo
@@ -226,14 +207,21 @@ tableNo, employeeNo
 The notation is taken from mathematics where it is an established convention for indicating an entity number.
 An elegant alternative is to prefix such variables with an i: iTable, iEmployee. This effectively makes them named iterators.
 
-###25. Iterator variables should be called i, j, k etc.
+###25. Iterator variables should be called i, j, k if the loop is rather small (less than 10 lines) For larger loops it makes sense to use names sufficed by idx:
 ```c++
-for (int i = 0; i < nTables); i++) {
+for (int i = 0; i < nTables); ++i) {
   :
 }
-
-for (vector<MyClass>::iterator i = list.begin(); i != list.end(); i++) {
-  Element element = *i;
+for (int pointIdx = 0; pointIdx < nPoints); ++pointIdx) {
+  :
+//potentially lots of code
+  :
+}
+```
+Iterators should be called it
+```c++
+for (vector<MyClass>::iterator it = list.begin(); it != list.end(); ++it) {
+  Element element = *it;
   ...
 }
 ```
