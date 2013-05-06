@@ -3,7 +3,7 @@ Version 4.9, January 2011
 
 Geotechnical Software Services &copy; 1996 - 2011
 
-Edits &copy; Paul Furgale 2012
+Edits &copy; Paul Furgale, Hannes Sommer, Simon Lynen 2013
 
 # 1 Introduction
 
@@ -55,7 +55,7 @@ Common practice in the C++ development community.
 line, savingsAccount
 ```
 Common practice in the C++ development community. Makes variables easy to distinguish from types, and effectively resolves potential naming collision as in the declaration Line line;
-### 5. Named constants (including enumeration values) must be all uppercase using underscore to separate words.
+### 5. Named constants (including enumeration values) must be all uppercase using underscore to separate words. [Discussion](https://github.com/ethz-asl/programming_styleguide/issues/1)
 ```c++
 MAX_ITERATIONS, COLOR_RED, PI
 ```
