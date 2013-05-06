@@ -218,6 +218,9 @@ for (int pointIdx = 0; pointIdx < nPoints); ++pointIdx) {
   :
 }
 ```
+The notation is taken from mathematics where it is an established convention for indicating iterators.
+Variables named j, k etc. should be used for nested loops only. This also follows the rule of having longer names for variables with larger scope.
+
 Iterators should be called it
 ```c++
 for (vector<MyClass>::iterator it = list.begin(); it != list.end(); ++it) {
@@ -225,8 +228,6 @@ for (vector<MyClass>::iterator it = list.begin(); it != list.end(); ++it) {
   ...
 }
 ```
-The notation is taken from mathematics where it is an established convention for indicating iterators.
-Variables named j, k etc. should be used for nested loops only.
 
 ###26. The prefix is should be used for boolean variables and methods.
 ```c++
@@ -246,7 +247,7 @@ There are a few alternatives to the is prefix that fit better in some situations
 ```c++
 get/set, add/remove, create/destroy, start/stop, insert/delete,
 increment/decrement, old/new, begin/end, first/last, up/down, min/max,
-next/previous, old/new, open/close, show/hide, suspend/resume, etc.
+next/previous, open/close, show/hide, suspend/resume, etc.
 ```
 Reduce complexity by symmetry.
 ###28. Abbreviations in names should be avoided.
@@ -295,6 +296,17 @@ An alternative approach is to always refer to the constants through their common
 
 Note also that the enum name typically should be singular as in enum Color {...}. A plural name like enum Colors {...} may look fine when declaring the type, but it will look silly in use.
 
+The C++11 enum class specifier can be used. The values cannot be implicitly converted to int anymore enforcing additional type-safety.
+
+```c++
+enum class Enumeration {
+    Val1,
+    Val2,
+    Val3 = 100,
+    Val4 // = 101
+};
+```
+
 ###32. Exception classes should be suffixed with Exception.
 ```c++
 class AccessException
@@ -319,12 +331,12 @@ These are all accepted C++ standards for file extension.
 MyClass.hpp, MyClass.cpp
 ```
 Makes it easy to find the associated files of a given class. An obvious exception is template classes that must be both declared and defined inside a .hpp file.
-###36. All definitions should reside in source files.
+###36. All definitions should reside in source files. If inlining is desired, the respective function definition should be moved to a separate implementation header which is included at the end of the header.
 ```c++
 class MyClass
 {
 public:
-  int getValue () {return value_;}  // NO!
+  int getValue () {return value_;}  // NO, unless inlining required.
   ...
 
 private:
@@ -332,32 +344,7 @@ private:
 }
 ```
 The header files should declare an interface, the source file should implement it. When looking for an implementation, the programmer should always know that it is found in the source file.
-###37. File content must be kept within 80 columns.
-80 columns is a common dimension for editors, terminal emulators, printers and debuggers, and files that are shared between several people should keep within these constraints. It improves readability when unintentional line breaks are avoided when passing a file between programmers.
-###38. Special characters like TAB and page break must be avoided.
-These characters are bound to cause problem for editors, printers, terminal emulators or debuggers when used in a multi-programmer, multi-platform environment.
-###39. The incompleteness of split lines must be made obvious [1].
-```c++
-totalSum = a + b + c +
-           d + e;
 
-function (param1, param2,
-          param3);
-
-setText ("Long line split"
-         "into two parts.");
-
-for (int tableNo = 0; tableNo < nTables;
-     tableNo += tableStep) {
-  ...
-}
-```
-Split lines occurs when a statement exceed the 80 column limit given above. It is difficult to give rigid rules for how lines should be split, but the examples above should give a general hint.
-In general:
-
-Break after a comma.
-Break after an operator.
-Align the new line with the beginning of the expression on the previous line.
 ##4.2 Include Files and Include Statements
 
 ###40. Header files must contain an include guard.
@@ -392,7 +379,7 @@ Common practice. Avoid unwanted compilation side effects by "hidden" include sta
 Enforces information hiding.
 ###44. The parts of a class must be sorted public, protected and private [2][3]. All sections must be identified explicitly. Not applicable sections should be left out.
 The ordering is "most public first" so people who only wish to use the class can stop reading when they reach the protected/private sections.
-###45. Type conversions must always be done explicitly. Never rely on implicit type conversion.
+###45. Type conversions should always be done explicitly. You should not rely on implicit type conversion.
 ```c++
 floatValue = static_cast<float>(intValue); // NOT: floatValue = intValue;
 ```
@@ -410,10 +397,11 @@ In these cases it should be left uninitialized rather than initialized to some p
 ###47. Variables must never have dual meaning.
 Enhance readability by ensuring all concepts are represented uniquely. Reduce chance of error by side effects.
 ###48. Use of global variables should be minimized.
-In C++ there is no reason global variables need to be used at all. The same is true for global functions or file scope (static) variables.
+In C++ there is no reason global variables need to be used at all. The same is true for global functions.
+###48b. Use of static variables should be minimized.
+In C++ there only a few situations where static variables need to be used at all. One example is the Singleton pattern. In most other cases static variables should be replaced by enums.
 ###49. Class variables should never be declared public.
 The concept of C++ information hiding and encapsulation is violated by public variables. Use private variables and access functions instead. One exception to this rule is when the class is essentially a data structure, with no behavior (equivalent to a C struct). In this case it is appropriate to make the class' instance variables public [2].
-Note that structs are kept in C++ for compatibility with C only, and avoiding them increases the readability of the code by reducing the number of constructs used. Use a class instead.
 
 ###51. C++ pointers and references should have their reference symbol next to the type rather than to the name.
 ```c++
@@ -421,7 +409,13 @@ float* x; // NOT: float *x;
 int& y;   // NOT: int &y;
 ```
 The pointer-ness or reference-ness of a variable is a property of the type rather than the name. C-programmers often use the alternative approach, while in C++ it has become more common to follow this recommendation.
-###53. Implicit test for 0 should not be used other than for boolean variables and pointers.
+
+###52. Test of a pointer should use the C++11 nullptr type or implicit conversion to it instead of comparing against NULL / 0.
+```c++
+if (data != nullptr)  // NOT: if (data == NULL)
+if(data) //NOT: if (data == 0)
+```
+###53. Implicit test for 0 should not be used other than for boolean variables.
 ```c++
 if (nLines != 0)  // NOT: if (nLines)
 if (value != 0.0) // NOT: if (value)
