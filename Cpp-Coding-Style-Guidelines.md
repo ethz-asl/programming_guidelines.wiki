@@ -98,14 +98,14 @@ model::analyzer, io::iomanager, common::math::geometry
 typedef std::vector<cv::Point> PointVector; //NOT: PointVector_t, NOT: PointVector_type
 typedef boost::shared_ptr<aslam::Camera> CameraPtr; //NOT: Camera_ptr
 ```
-Using the same naming convention as for types allows easier exchange in cases where a typename is replaced by an actual type later.
+Using the same naming convention as for types allows easier exchange in cases where a typename is replaced by an actual type later. [Discussion](https://github.com/ethz-asl/programming_styleguide/issues/2).
 
-### 9. Names representing template types should be a single uppercase letter.
+### 9. Names representing template types should a single letter in case there are few arguments and their meaning is clear. Otherwise the arguments should be prefixed by the argument type and contain a mixed-case word describing the meaning of the argument.
 ```c++
-template<class T> ...
-template<class C, class D> ...
+template<typename T> ...
+template<int I_ROWS, bool B_RowMajor, typename F_SortingFunctor, typename T_ValueType> ...
 ```
-Common practice in the C++ development community. This makes template names stand out relative to all other names used.
+Common practice in the C++ development community. This makes template names stand out relative to all other names used. [Discussion](https://github.com/ethz-asl/programming_styleguide/issues/3)
 ### 9. Abbreviations and acronyms must not be uppercase when used as name [4].
 ```c++
 exportHtmlSource(); // NOT: exportHTMLSource();
