@@ -76,7 +76,7 @@ In cases where the value is needed as a constant expression two possibilities ar
 ```
 Or defining an enum:
 ```c++
-  enum MyConstants 
+  enum MyConstants //the enum name is a type and therefore written mixed-case
   {
     MAX_ITERATIONS = 25, 
   }
