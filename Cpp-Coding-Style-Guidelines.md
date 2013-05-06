@@ -1,7 +1,9 @@
 Forked from http://geosoft.no/development/cppstyle.html on July 5, 2012
 Version 4.9, January 2011
+Merged with the Google style-guide http://google-styleguide.googlecode.com/svn/trunk/cppguide.xml on May 6, 2013
 
 Geotechnical Software Services &copy; 1996 - 2011
+Google Inc Revision 3.245  &copy; 2013
 
 Edits &copy; Paul Furgale, Hannes Sommer, Simon Lynen 2013
 
@@ -91,8 +93,14 @@ Common practice in the C++ development community. This is identical to variable 
 ```c++
 model::analyzer, io::iomanager, common::math::geometry
 ```
-Common practice in the C++ development community.
-### 8. Names representing template types should be a single uppercase letter.
+### 8. Names representing typedefs should be written like type names.
+```c++
+typedef std::vector<cv::Point> PointVector; //NOT: PointVector_t, NOT: PointVector_type
+typedef boost::shared_ptr<aslam::Camera> CameraPtr; //NOT: Camera_ptr
+```
+Using the same naming convention as for types allows easier exchange in cases where a typename is replaced by an actual type later.
+
+### 9. Names representing template types should be a single uppercase letter.
 ```c++
 template<class T> ...
 template<class C, class D> ...
@@ -104,12 +112,12 @@ exportHtmlSource(); // NOT: exportHTMLSource();
 openDvdPlayer();    // NOT: openDVDPlayer();
 ```
 Using all uppercase for the base name will give conflicts with the naming conventions given above. A variable of this type would have to be named dVD, hTML etc. which obviously is not very readable. Another problem is illustrated in the examples above; When the name is connected to another, the readbility is seriously reduced; the word following the abbreviation does not stand out as it should.
-### 10. Global variables should always be referred to using the :: operator.
+### 11. Global variables should always be referred to using the :: operator.
 ```c++
 ::mainWindow.open(), ::applicationContext.getName()
 ```
 In general, the use of global variables should be avoided. Consider using singleton objects instead.
-### 11. Private class variables should have underscore suffix.
+### 12. Private class variables should have underscore suffix.
 ```c++
 class SomeClass {
   private:
@@ -128,7 +136,7 @@ An issue is whether the underscore should be added as a prefix or as a suffix. B
 
 It should be noted that scope identification in variables has been a controversial issue for quite some time. It seems, though, that this practice now is gaining acceptance and that it is becoming more and more common as a convention in the professional development community.
 
-### 12. Generic variables should have the same name as their type.
+### 13. Generic variables should have the same name as their type.
 ```c++
 void setTopic(Topic* topic) // NOT: void setTopic(Topic* value)
                             // NOT: void setTopic(Topic* aTopic)
@@ -145,7 +153,7 @@ Non-generic variables have a role. These variables can often be named by combini
   Point  startingPoint, centerPoint;
   Name   loginName;
 ```
-### 13. All names should be written in English.
+### 14. All names should be written in English.
 ```c++
 fileName;   // NOT: filNavn
 ```
