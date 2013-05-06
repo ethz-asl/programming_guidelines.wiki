@@ -1,7 +1,7 @@
 Forked from http://geosoft.no/development/cppstyle.html on July 5, 2012
 Version 4.9, January 2011
 
-Merged with the Google style-guide http://google-styleguide.googlecode.com/svn/trunk/cppguide.xml on May 6, 2013
+Merged with the Google style-guide[Google style guide](http://google-styleguide.googlecode.com/svn/trunk/cppguide.xml) on May 6, 2013
 
 Geotechnical Software Services &copy; 1996 - 2011
 
