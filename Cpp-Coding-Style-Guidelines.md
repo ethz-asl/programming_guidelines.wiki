@@ -410,13 +410,19 @@ int& y;   // NOT: int &y;
 ```
 The pointer-ness or reference-ness of a variable is a property of the type rather than the name. C-programmers often use the alternative approach, while in C++ it has become more common to follow this recommendation.
 
-###55. Implicit test for 0 should not be used other than for boolean variables.
+###55. Implicit test for 0 should not be used other than for boolean variables and pointers.
 ```c++
 if (nLines != 0)  // NOT: if (nLines)
 if (value != 0.0) // NOT: if (value)
 ```
 It is not necessarily defined by the C++ standard that ints and floats 0 are implemented as binary 0. Also, by using an explicit test the statement gives an immediate clue of the type being tested.
 It is common also to suggest that pointers shouldn't test implicitly for 0 either, i.e. if (line == 0) instead of if (line). The latter is regarded so common in C/C++ however that it can be used.
+
+###55b. Test of a pointer should use the C++11 nullptr type or implicit conversion to it instead of comparing against NULL / 0.
+```c++
+if (data != nullptr)  // NOT: if (data == NULL)
+if(data) //NOT: if (data == 0)
+```
 
 ###56. Variables should be declared in the smallest scope possible.
 Keeping the operations on a variable within a small scope, it is easier to control the effects and side effects of the variable.
@@ -538,11 +544,7 @@ int getValue()   // NOT: getValue()
 If not exlicitly listed, C++ implies int return value for functions. A programmer must never rely on this feature, since this might be confusing for programmers not aware of this artifact.
 ###69. goto should not be used.
 Goto statements violate the idea of structured code. Only in some very few cases (for instance breaking out of deeply nested structures) should goto be considered, and only if the alternative structured counterpart is proven to be less readable.
-###70. Test of a pointer should use the C++11 nullptr type or implicit conversion to it instead of comparing against NULL / 0.
-```c++
-if (data != nullptr)  // NOT: if (data == NULL)
-if(data) //NOT: if (data == 0)
-```
+
 #6 Layout and Comments
 
 ##6.1 Auto Formatting of Indentiations
