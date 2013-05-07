@@ -519,8 +519,8 @@ if (!(fileHandle = open(fileName, "w"))) {
 Conditionals with executable statements are just very difficult to read. This is especially true for programmers new to C/C++.
 ##5.5 Miscellaneous
 
-- take care of the default generated functions (default constructor,
-copy constructor, assignment, destructor), C++11 adds move constructor and move assignment operator
+###65. Take care of the default generated functions 
+Default constructor, Copy constructor, Assignment, Destructor, C++11 adds move constructor and move assignment operator
 
 ###65. Whenever possible, use forward declaration, and include statement in the cpp file
 
