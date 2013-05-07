@@ -356,6 +356,7 @@ The header files should declare an interface, the source file should implement i
 ```
 The construction is to avoid compilation errors. The name convention resembles the location of the file inside the source tree and prevents naming conflicts.
 ###41. Include statements should be sorted and grouped. Sorted by their hierarchical position in the system with low level files included first. Leave an empty line between groups of include statements.
+The order of includes should be: C libs / C++ stl / ... / local includes. Local includes should be included using " ", others using <>. The include statements should be grouped by libraries.
 ```c++
 #include <fstream>
 #include <iomanip>
@@ -369,7 +370,10 @@ The construction is to avoid compilation errors. The name convention resembles t
 In addition to show the reader the individual include files, it also give an immediate clue about the modules that are involved.
 Include file paths must never be absolute. Compiler directives should instead be used to indicate root directories for includes.
 
-###42. Include statements must be located at the top of a file only.
+###42. Avoid nested includes, all what the class needs should be included, for clarity
+Include all files which are required in the current translation unit. Do not rely on the include being done earlier up the include hierarchy.
+
+###42b. Include statements must be located at the top of a file only.
 Common practice. Avoid unwanted compilation side effects by "hidden" include statements deep into a source file.
 #5 Statements
 
@@ -515,6 +519,21 @@ if (!(fileHandle = open(fileName, "w"))) {
 Conditionals with executable statements are just very difficult to read. This is especially true for programmers new to C/C++.
 ##5.5 Miscellaneous
 
+- take care of the default generated functions (default constructor,
+copy constructor, assignment, destructor), C++11 adds move constructor and move assignment operator
+
+###65. whenever possible, use forward declaration, and include statement in the cpp file
+
+###65.use design patterns whenever it applies
+
+###65. never have lengthy files or functions, this usually indicates a
+problem in the project structure
+a good serialization scheme right from the beginning of the design (binary and ASCII)
+
+###65. Whenever possible, avoid too many dependencies on external libraries
+
+###65. Add a namespace around your project, this helps integration with other projects.
+
 ###65. The use of magic numbers in the code should be avoided. Numbers other than 0 and 1 should be considered declared as named constants instead.
 If the number does not have an obvious meaning by itself, the readability is enhanced by introducing a named constant instead. A different approach is to introduce a method from which the constant can be accessed.
 ###66. Floating point constants should always be written with decimal point and at least one decimal.
@@ -546,6 +565,11 @@ If not exlicitly listed, C++ implies int return value for functions. A programme
 Goto statements violate the idea of structured code. Only in some very few cases (for instance breaking out of deeply nested structures) should goto be considered, and only if the alternative structured counterpart is proven to be less readable.
 
 #6 Layout and Comments
+##6.1 A copyright banner should be included at the top of every file
+
+##6.2 The license file corresponding to the copyright license should be included in the project
+
+##6.3 Use doxygen to document at least all public interfaces
 
 ##6.1 Auto Formatting of Indentiations
 A discussion about the code formatter can be found here: [Formatter](https://github.com/ethz-asl/programming_styleguide/issues/8)
