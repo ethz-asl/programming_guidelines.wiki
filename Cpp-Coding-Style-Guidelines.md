@@ -522,17 +522,24 @@ Conditionals with executable statements are just very difficult to read. This is
 - take care of the default generated functions (default constructor,
 copy constructor, assignment, destructor), C++11 adds move constructor and move assignment operator
 
-###65. whenever possible, use forward declaration, and include statement in the cpp file
+###65. Whenever possible, use forward declaration, and include statement in the cpp file
 
-###65.use design patterns whenever it applies
+###65. Use design patterns whenever it applies
 
-###65. never have lengthy files or functions, this usually indicates a
-problem in the project structure
-a good serialization scheme right from the beginning of the design (binary and ASCII)
+###65. Add unit tests to test your code
+Adding unit tests allows easy verification and motivates a code style which breaks down complex algorithms in individual modules, thus reducing code duplication.
+
+###65. Never have lengthy files or functions, this usually indicates a problem in the project structure
+Optimally functions should be shorter than 300 lines and contain a single functionality which can also be tested externally. Separation in several translation units speeds up compilation time and improves clarity.
+
+###65. Introduce a good serialization scheme right from the beginning of the design (binary and ASCII)
+Make yourself familiar with boost serialization and the many wrappers available at the ASL code source.
 
 ###65. Whenever possible, avoid too many dependencies on external libraries
+Before adding a dependency to an external library for just a few function calls, think about whether the functionality can't also be provided by an existing dependency or implemented inside your project.
 
 ###65. Add a namespace around your project, this helps integration with other projects.
+Using namespaces keeps the global namespace clean and avoids ambiguity of names for types, methods etc.
 
 ###65. The use of magic numbers in the code should be avoided. Numbers other than 0 and 1 should be considered declared as named constants instead.
 If the number does not have an obvious meaning by itself, the readability is enhanced by introducing a named constant instead. A different approach is to introduce a method from which the constant can be accessed.
