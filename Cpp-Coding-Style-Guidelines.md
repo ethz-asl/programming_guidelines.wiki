@@ -418,7 +418,7 @@ if (value != 0.0) // NOT: if (value)
 It is not necessarily defined by the C++ standard that ints and floats 0 are implemented as binary 0. Also, by using an explicit test the statement gives an immediate clue of the type being tested.
 It is common also to suggest that pointers shouldn't test implicitly for 0 either, i.e. if (line == 0) instead of if (line). The latter is regarded so common in C/C++ however that it can be used.
 
-###55b. Test of a pointer should use the C++11 nullptr type or implicit conversion to it instead of comparing against NULL / 0.
+###70. Test of a pointer should use the C++11 nullptr type or implicit conversion to it instead of comparing against NULL / 0.
 ```c++
 if (data != nullptr)  // NOT: if (data == NULL)
 if(data) //NOT: if (data == 0)
