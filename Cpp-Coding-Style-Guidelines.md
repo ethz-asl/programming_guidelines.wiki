@@ -111,7 +111,7 @@ template<int I_ROWS, bool B_RowMajor, typename F_SortingFunctor, typename T_Valu
 ```
 Common practice in the C++ development community. This makes template names stand out relative to all other names used. [Discussion](https://github.com/ethz-asl/programming_styleguide/issues/3)
 
-### 9. Abbreviations and acronyms must not be uppercase when used as name [4].
+### 10. Abbreviations and acronyms must not be uppercase when used as name [4].
 ```c++
 exportHtmlSource(); // NOT: exportHTMLSource();
 openDvdPlayer();    // NOT: openDVDPlayer();
