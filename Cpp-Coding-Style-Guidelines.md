@@ -173,13 +173,15 @@ line.getLength();   // NOT: line.getLineLength();
 The latter seems natural in the class declaration, but proves superfluous in use, as shown in the example.
 ## 3.2 Specific Naming Conventions
 
-### 17. The terms get/set must be used where an attribute is accessed directly.
+### 17. The terms get/set must be used where an attribute is accessed directly. Use getVariableRef() if a reference is returned:
 ```c++
 employee.getName();
 employee.setName(name);
 
 matrix.getElement(2, 4);
 matrix.setElement(2, 4, value);
+
+person.getAgeRef();
 ```
 Common practice in the C++ development community. In Java this convention has become more or less standard.
 [Discussion about how to handle references](https://github.com/ethz-asl/programming_styleguide/issues/5)
