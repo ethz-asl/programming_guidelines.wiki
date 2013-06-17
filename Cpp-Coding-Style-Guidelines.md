@@ -102,12 +102,12 @@ typedef boost::shared_ptr<aslam::Camera> CameraPtr; //NOT: Camera_ptr
 ```
 Using the same naming convention as for types allows easier exchange in cases where a typename is replaced by an actual type later. [Discussion](https://github.com/ethz-asl/programming_styleguide/issues/2).
 
-### 9. Names representing template parameters should a single letter in case there are few arguments and their meaning is clear. Otherwise the parameters should be prefixed by the parameter type and contain a mixed-case word describing the meaning of the parameter.
-While their use is exchangeable for template parameters, typename should be prefered to class as template parameter specifier. 
+### 9. Names representing template parameters should be named like types but with an trailing underscore or with a single capital letter in case there are few arguments and their meaning is clear.
+While their use is exchangeable for template parameters, `typename` should be preferred to `class` as template parameter specifier. 
 
 ```c++
 template<typename T> ...
-template<int I_Rows, bool B_RowMajor, typename F_SortingFunctor, typename T_ValueType> ...
+template<int Rows_, bool RowMajor_, typename SortingFunctor_, typename ValueType_> ...
 ```
 Common practice in the C++ development community. This makes template names stand out relative to all other names used. [Discussion](https://github.com/ethz-asl/programming_styleguide/issues/3)
 
