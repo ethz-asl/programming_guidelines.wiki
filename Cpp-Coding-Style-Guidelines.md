@@ -323,29 +323,60 @@ Increase readability. Makes it clear what the unit should do and especially all 
 
 ##4.1 Source Files
 
-###34. C++ header files should have the extension .hpp (preferred) or .h. Source files can have the extension .cpp.
+###34. C++ header files should have the extension .hpp (preferred) or .h. Source files should have the extension .cpp.
 ```
 MyClass.cpp, MyClass.hpp
 ```
 These are all accepted C++ standards for file extension.
 ###35. A class should be declared in a header file and defined in a source file where the name of the files match the name of the class.
 ```c++
-MyClass.hpp, MyClass.cpp
+include/MyClass.hpp, src/MyClass.cpp
 ```
-Makes it easy to find the associated files of a given class. An obvious exception is template classes that must be both declared and defined inside a .hpp file.
-###36. All definitions should reside in source files. If inlining is desired, the respective function definition should be moved to a separate implementation header which is included at the end of the header.
+This makes it easy to find the associated files of a given class. 
+
+An exception is template classes that must be both declared and defined inside a .hpp file. In this case it is good practise to put the implementing header file in a separate implementation folder. 
 ```c++
+include/MyTemplatedClass.hpp, include/implementation/MyTemplatedClass.hpp
+```
+Another important exception is when a class requires some additional structures / classes. If for internal usage or as helper class for its users or hidden virtual implementations for a public interfaces. Those 'satellite' classes can be grouped together with the 'main' class in its source file and - if necessary - also in its (implementing) header file. [Discussion](https://github.com/ethz-asl/programming_styleguide/issues/6)
+
+###36. All definitions should reside in source files. 
+Except the definition needs to stay in an included file (inline functions or any templated definition). Then it should be in a separate implementation header which is included at the end of the declaring header. Only definitions that are also very short and trivial as simple getters, setters or constructors with short initialization lists only or empty function implementations may be written directly in the declaring header file. [Discussion](https://github.com/ethz-asl/programming_styleguide/issues/6)
+
+A non-templated class in MyClass.hpp:
+```c++
+...
 class MyClass
 {
 public:
-  int getValue () {return value_;}  // NO, unless inlining required.
+  int getValue () const {return value_;}  // NO, unless inlining required.
   ...
 
 private:
   int value_;
-}
+};
+...
 ```
-The header files should declare an interface, the source file should implement it. When looking for an implementation, the programmer should always know that it is found in the source file.
+A templated class in MyTemplatedClass.hpp:
+```c++
+...
+template<typename T>
+class MyTemplatedClass
+{
+public:
+  virtual ~MyTemplatedClass(){} // Okay because trivial and templated.
+  int getValue () const {return value_;} // Okay because trivial and templated.
+
+  int calcComplicated(); // Only declaration in this header file because its definition is nontrivial.
+  ...
+
+private:
+  int value_;
+};
+
+#include "implementation/MyTemplatedClass.hpp"
+...
+```
 
 ##4.2 Include Files and Include Statements
 
