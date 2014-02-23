@@ -11,7 +11,7 @@ Work on your changes, try to keep them concise.
 * Commit liberally.
 
 Test and verify your changes.
-* Use gTest (see below), try to test also less common cases.
+* Use gTest (see [here](Description-of-basic-cpp-libraries)), try to test also less common cases.
 * Think about wrong inputs to your methods and try to catch them.
 
 Code review process ([overview](https://help.github.com/articles/using-pull-requests))
