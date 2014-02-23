@@ -1,12 +1,3 @@
-## Style
-
-### C++ Coding Style Guide
-
-[github.com/ethz-asl/programming_styleguide](https://github.com/ethz-asl/programming_styleguide)
-
-* Style guide, mostly the Google style-guide
-
-
 ## Tools
 
 ### Schweizer-Messer
