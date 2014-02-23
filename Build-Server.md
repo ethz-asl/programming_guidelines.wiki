@@ -17,7 +17,7 @@ The build server can be accessed from here: http://129.132.38.183:8080/
 
 The build-server job overview looks like this:
 
-![](https://raw.github.com/ethz-asl/aslam_install/master/wiki/bs_overview.png?token=966785__eyJzY29wZSI6IlJhd0Jsb2I6ZXRoei1hc2wvYXNsYW1faW5zdGFsbC9tYXN0ZXIvd2lraS9ic19vdmVydmlldy5wbmciLCJleHBpcmVzIjoxMzkzNjA3MTY0fQ%3D%3D--e665895682514e7221bd24a6685a573550677efe)
+![](https://raw.github.com/ethz-asl/programming_guidelines/master/wiki/bs_overview.png)
 
 ####Troubleshooting
 **Missing the READ permission:** You need to be member of the ethzasl organization and make your membership public. If the access does not work, write a mail to slynen@ethz.ch.
@@ -25,7 +25,7 @@ The build-server job overview looks like this:
 - Select a build job that you want to use from the overview page.
 - Trigger a job by clicking "Build with Parameters"
 
-![](https://raw.github.com/ethz-asl/aslam_install/master/wiki/bs_job.png?token=966785__eyJzY29wZSI6IlJhd0Jsb2I6ZXRoei1hc2wvYXNsYW1faW5zdGFsbC9tYXN0ZXIvd2lraS9ic19qb2IucG5nIiwiZXhwaXJlcyI6MTM5MzYwNzE5MH0%3D--befe198b5f9cdf6dc93da9d0ec3dc79cea22ee84)
+![](https://raw.github.com/ethz-asl/programming_guidelines/master/wiki/bs_job.png)
 
 - Specifying a ```branch``` or the ```SHA``` of a particular commit.
 - Click ```build``` to start the build.
