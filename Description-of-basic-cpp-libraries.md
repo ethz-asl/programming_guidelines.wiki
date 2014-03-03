@@ -27,3 +27,7 @@
 ### Eigen
 
 [http://eigen.tuxfamily.org](http://eigen.tuxfamily.org)
+* [Quick reference guide](http://eigen.tuxfamily.org/dox/group__QuickRefPage.html)
+* [Getting started](http://eigen.tuxfamily.org/dox/GettingStarted.html)
+* [Long tutorial](http://eigen.tuxfamily.org/dox/group__TutorialMatrixClass.html)
+* [Eigen and MATLAB quick reference](http://eigen.tuxfamily.org/dox/AsciiQuickReference.txt)
