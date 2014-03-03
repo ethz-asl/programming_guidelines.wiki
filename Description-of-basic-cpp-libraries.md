@@ -26,7 +26,10 @@
 
 ### Eigen
 
+Eigen is a C++ template library for linear algebra: matrices, vectors, numerical solvers, and related algorithms.
+
 [http://eigen.tuxfamily.org](http://eigen.tuxfamily.org)
+
 * [Quick reference guide](http://eigen.tuxfamily.org/dox/group__QuickRefPage.html)
 * [Getting started](http://eigen.tuxfamily.org/dox/GettingStarted.html)
 * [Long tutorial](http://eigen.tuxfamily.org/dox/group__TutorialMatrixClass.html)
