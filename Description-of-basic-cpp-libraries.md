@@ -23,3 +23,7 @@
 [code.google.com/p/googletest/](https://code.google.com/p/googletest/wiki/Documentation)
 
 * Write testable code (small methods with simple input/output)
+
+### Eigen
+
+[http://eigen.tuxfamily.org](http://eigen.tuxfamily.org)
