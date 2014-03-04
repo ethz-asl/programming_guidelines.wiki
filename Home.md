@@ -5,3 +5,12 @@
 - [Descriptions of how to profile code](Profiling-Code)
 - [Description of the code-review process](Code-review-process)
 - [Description of the build-server and continuous integration tests](Build-Server)
+
+#### The robot operating system ROS
+Nice and easy to understand tutorials to get started with ROS for beginners can be found here:
+* [ROS C++ Hello World (The Simplest ROS Tutorial)](http://jbohren.com/articles/roscpp-hello-world)
+* [A Gentle Introduction to Catkin](http://jbohren.com/articles/gentle-catkin-intro/)
+* [Building Modular ROS Packages](http://jbohren.com/articles/modular-ros-packages/)
+
+Solving Problems:
+* A good starting point is the website http://answers.ros.org
