@@ -57,6 +57,7 @@ You can now see a couple of additional tools, by selecting their summary pages f
 ***
 ![](https://raw.github.com/ethz-asl/programming_guidelines/master/wiki/build-passed.png)
 
-* Test results: The results from gtests automatically run after the build passed.
-* Open Tasks: The code-base is automatically crawled for comments including ```TODO``` or ```FIXME``` and these are then summarized.
-* Cpp-check: A static analysis is run on the code to identify common problems. E.g. null-ptr dereferencing, undefined value usage etc.
+* **Test results**: The results from gtests automatically run after the build passed.
+* **Compiler Warnings**: The number of compiler warnings and history thereof.
+* **Open Tasks**: The code-base is automatically crawled for comments including ```TODO``` or ```FIXME``` and these are then summarized.
+* **Cpp-check**: A static analysis is run on the code to identify common problems. E.g. null-ptr dereferencing, undefined value usage etc.
