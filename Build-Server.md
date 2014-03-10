@@ -43,12 +43,17 @@ The status of a build is marked in two ways:
 
 **Never merge a branch that does not build on the build-server.**
 
+### Debugging failed builds
+Access the failed build by clicking the icon next to a commit in a pull-request.
+* Click on Console-Output to access the output of the compiler. (You might need to click on "full-log" at the top to see the full output).
+* You can use the "Parsed Console Output" menu item from the menu on the left to access filtered output with just errors and warnings.
+
 ### Analyzing the build results
 You can access particular builds for a project:
 * by going to the build-server, project page, then picking a build-number from the list on the left.
 * by clicking the icon next to a commit in a pull-request.
 
 You can now see a couple of additional tools, by selecting their summary pages from the menu on the left:
-1) Test results: The results from gtests automatically run after the build passed.
-2) Open Tasks: The code-base is automatically crawled for comments including ```TODO``` or ```FIXME``` and these are then summarized.
-3) Cpp-check: A static analysis is run on the code to identify common problems. E.g. null-ptr dereferencing, undefined value usage etc.
+* Test results: The results from gtests automatically run after the build passed.
+* Open Tasks: The code-base is automatically crawled for comments including ```TODO``` or ```FIXME``` and these are then summarized.
+* Cpp-check: A static analysis is run on the code to identify common problems. E.g. null-ptr dereferencing, undefined value usage etc.
