@@ -54,7 +54,7 @@ The status of a build is marked in two ways:
 **Never merge a branch that does not build on the build-server.**
 
 ### Debugging failed builds
-Access the failed build by clicking the icon next to a commit in a pull-request.
+Access the failed build by clicking the red-cross-icon next to a commit in a pull-request.
 * Click on Console-Output to access the output of the compiler. (You might need to click on "full-log" at the top to see the full output).
 * You can use the "Parsed Console Output" menu item from the menu on the left to access filtered output with just errors and warnings.
 
