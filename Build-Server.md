@@ -35,5 +35,12 @@ The build-server job overview looks like this:
 * Whenever you push a new commit to a branch where there is a pull-request opened already, this new commit will be automatically build.
 * To manually rebuild the last commit of a pull-request, add the following comment to the pull-request: ```Jenkins test this please``` using the commenting function at the pull-request page.
 
+The status of a build is marked in two ways:
+
+* Next to each commit a check-mark or cross signals if a build was successful. Clicking on the icon takes you to the build-status page on the build server.
+* The merge button at the end of the pull-request is yellow if the build failed or is pending. The button turns green if the build is successful.
+![](https://raw.github.com/ethz-asl/programming_guidelines/master/wiki/pr-build-server-status.png)
+
+
 ####Analyzing the build results
 ```TODO(slynen): Add description of additional tools.```
