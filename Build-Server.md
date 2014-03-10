@@ -1,6 +1,16 @@
 ##Continuous integration and the build-server
 Continuous integration (CI) is the practice, of building a repository several times a day, checking that there are no compilation errors and test failures. Additionally before any commit is merged to the master, it must build successfully on the build-server. (This is part of a code-review / build-test, see below).
 
+See how many bugs you can spot in the following example:
+```
+int main() {
+  int* foo = new int[4], *bar = new int[4];
+  std::thread{[&](){bar++;}}.detach();
+  delete foo;
+  return *foo + (*++bar) + bar[3];
+}
+```
+
 ### Build tests and unit tests
 We ensure the basic level of integrity by automatically building all repositories several times a day and running unit-tests. This can eliminate the following errors:
 - General compilation errors caused by syntax errors, missing includes, wrong include paths.
