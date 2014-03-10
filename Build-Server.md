@@ -54,7 +54,10 @@ You can access particular builds for a project:
 * by clicking the icon next to a commit in a pull-request.
 
 You can now see a couple of additional tools, by selecting their summary pages from the menu on the left or from the summary page of a build:
+***
 ![](https://raw.github.com/ethz-asl/programming_guidelines/master/wiki/build-passed.png)
+***
+
 * Test results: The results from gtests automatically run after the build passed.
 * Open Tasks: The code-base is automatically crawled for comments including ```TODO``` or ```FIXME``` and these are then summarized.
 * Cpp-check: A static analysis is run on the code to identify common problems. E.g. null-ptr dereferencing, undefined value usage etc.
