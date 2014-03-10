@@ -14,12 +14,17 @@ Test and verify your changes.
 * Use gTest (see [here](Description-of-basic-cpp-libraries)), try to test also less common cases.
 * Think about wrong inputs to your methods and try to catch them.
 
-Code review process ([overview](https://help.github.com/articles/using-pull-requests))
+#### Code review process [overview](https://help.github.com/articles/using-pull-requests)
+**As an author of a change:**
 * Issue a pull-request on github: [creating-a-pull-request](https://help.github.com/articles/creating-a-pull-request)
-* Ask your co-students and supervisor to review the code.
-* Look for memory-leaks, algorithmic errors, inefficiencies
-* You can learn a lot from this, as reviewer and as reviewed person
-* Iterate on the review comments.
-* Your supervisor will approve your changes.
-* Make sure your latest change is successfully tested by the build-server (if available).
+* Ask your co-students or supervisor to review the code.
+* Incorporate the comments and ask the reviewer to have another look after you incorporated the changes.
+* After the reviewer has approved the changes, don't add additional code.
+* Make sure your latest change is successfully tested by the build-server.
 * Merge the branch to master by hitting the merge button.
+
+**As a reviewer of someone's pull-request:**
+* Look for memory-leaks, algorithmic errors, inefficiencies, indexing errors to name a few.
+* Request changes for bugs, inefficient code etc.
+* Approve the changes. (a common comment is "this lgtm" (this looks good to me)).
+* The pull-request proposer now merges the code, whe she/he is ready.
