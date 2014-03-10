@@ -16,6 +16,9 @@ Finally, generate the call-graph pdf:
 google-pprof --pdf my_executable /tmp/my_executable.prof > my_executable_profiling.pdf
 ```
 
+The call graph then looks like:
+![](http://google-perftools.googlecode.com/svn/trunk/doc/pprof-test.gif)
+
 Other useful variables:
 ```
 CPUPROFILE_FREQUENCY=x
