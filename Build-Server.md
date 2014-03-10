@@ -41,6 +41,14 @@ The status of a build is marked in two ways:
 * The merge button at the end of the pull-request is yellow if the build failed or is pending. The button turns green if the build is successful.
 ![](https://raw.github.com/ethz-asl/programming_guidelines/master/wiki/pr-build-server-status.png)
 
+**Never merge a branch that does not build on the build-server.**
 
 ####Analyzing the build results
-```TODO(slynen): Add description of additional tools.```
+##### You can access particular builds for a project:
+* by going to the build-server, project page, then picking a build-number from the list on the left.
+* by clicking the icon next to a commit in a pull-request.
+
+##### You can now see a couple of additional tools, by selecting their summary pages from the menu on the left:
+1) Test results: The results from gtests automatically run after the build passed.
+2) Open Tasks: The code-base is automatically crawled for comments including ```TODO``` or ```FIXME``` and these are then summarized.
+3) Cpp-check: A static analysis is run on the code to identify common problems. E.g. null-ptr dereferencing, undefined value usage etc.
