@@ -14,7 +14,10 @@ Test and verify your changes.
 * Use gTest (see [here](Description-of-basic-cpp-libraries)), try to test also less common cases.
 * Think about wrong inputs to your methods and try to catch them.
 
-#### Code review process [overview](https://help.github.com/articles/using-pull-requests)
+#### Code review process
+##### Detailed process: [overview](https://help.github.com/articles/using-pull-requests)
+
+##### Brief description:
 **As an author of a change:**
 * Issue a pull-request on github: [creating-a-pull-request](https://help.github.com/articles/creating-a-pull-request)
 * Ask your co-students or supervisor to review the code.
