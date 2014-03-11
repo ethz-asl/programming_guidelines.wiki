@@ -25,6 +25,11 @@ int main() {
 ####Accessing the build server
 The build server can be accessed from here: http://129.132.38.183:8080/
 
+####Logging in
+We use github as authentification backend. So after pressing the login button on any page of the build server should take you to github for authentification. After logging in you have access to additional features including the ability to trigger builds.
+
+####Build server gui
+
 The build-server job overview looks like this:
 
 ![](https://raw.github.com/ethz-asl/programming_guidelines/master/wiki/bs_overview.png)
