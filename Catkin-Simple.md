@@ -1,8 +1,8 @@
 Catkin simple is a set of macros that can be used in normal catkin packages. The main idea is to simplify the CMakeLists of catkin packages in several ways:
-* Dependencies are just listed once as ```build-depend``` in the ```package.xml```, not also as ```run-depend``` etc.
-* Dependencies do *not* need to be listed again in the CMakeLists.txt
-* Explicit linking of dependencies is not needed anymore (e.g. no ```target_link_libraries(${PROJECT_NAME} ${catkin_LIBRARIES})``` needed)
-* Explicit inclusion of catkin include not needed anymore (e.g. no ```include_directories(${catkin_INCLUDES})``` needed)
+* Dependencies are **just listed once** as ```build-depend``` in the ```package.xml```, not also as ```run-depend``` etc.
+* Dependencies do **not** need to be listed again in the CMakeLists.txt
+* Explicit linking of dependencies is not needed anymore (e.g. **no** ```target_link_libraries(${PROJECT_NAME} ${catkin_LIBRARIES})``` needed)
+* Explicit inclusion of catkin include not needed anymore (e.g. **no** ```include_directories(${catkin_INCLUDES})``` needed)
 * Export and installation commands are both one-liners.
 
 A description of catkin simple can be found here: https://github.com/catkin/catkin_simple/blob/master/README.md
