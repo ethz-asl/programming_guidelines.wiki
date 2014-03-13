@@ -11,7 +11,7 @@
 - [Transitioning from rosbuild to catkin](http://wiki.ros.org/catkin/migrating_from_rosbuild)
 - [Catkin command detailed documentation](http://docs.ros.org/api/catkin/html/howto/index.html)
 - [Catkin simple](Catkin-Simple)
-- [Parallel-catkin-make-isolated aka. really, really fast catkin](pcmi)
+- [Catkin Command Line Tools (parallel build)](Catkin-Command-Line-Tools)
 
 #### The robot operating system ROS
 Nice and easy to understand tutorials to get started with ROS for beginners can be found here:
