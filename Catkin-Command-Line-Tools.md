@@ -1,13 +1,11 @@
-**Note: This is an experimental feature which might not always work.**
-
 ### Short reasoning behind this (just skip):
 Catkin can be a little slow for two reasons:
 * Catkin processes the dependencies of your workspace before starting to build the actual packages.
 * Catkin parallelizes the build of object files inside a package, but does not build packages in parallel.
 
-One reason for that is that catkin creates a single make target for all packages in your source space. A new command called catkin-make-isolated builds each package in the workspace individually, calling cmake, make etc [(cmi ROS)](http://www.ros.org/reps/rep-0134.html#catkin-make-isolated-options). This can be parallelized better. Parallel-catkin-make-isolated (pcmi) resolves dependencies on the fly and builds packages individually and in parallel can therefore speed up your build times significantly.
+One reason for that is that catkin creates a single make target for all packages in your source space. A new command called catkin-make-isolated builds each package in the workspace individually [(cmi ROS)](http://www.ros.org/reps/rep-0134.html#catkin-make-isolated-options). This can be parallelized better by resolving dependencies on the fly and therefore speeding up your build significantly.
 
-pcmi is part of the [catkin-tools](http://catkin-tools.readthedocs.org/en/latest/index.html), which is the preferred way of building catkin workspaces.
+This feature is part of the [catkin-tools](http://catkin-tools.readthedocs.org/en/latest/index.html), which is the preferred way of building catkin workspaces.
 
 ### Documentation of catkin-tools
 Can be found [here](http://catkin-tools.readthedocs.org/en/latest/index.html).
