@@ -11,9 +11,11 @@ To install parallel cmi follow these steps:
 We refer to your catkin_workspace as ```CATKIN_WS```, which could e.g. be located under ```~/catkin_ws```:
 
 ```
+export CATKIN_WS=~/catkin_ws
 cd $CATKIN_WS/src
 git clone https://github.com/ros/catkin.git -b parallel_cmi
 cd $CATKIN_WS
+cp $CATKIN_WS/src/catkin/cmake/templates/setup.sh.in devel/catkin/setup.sh
 catkin_make
 ```
 
