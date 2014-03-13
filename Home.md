@@ -8,6 +8,7 @@
 
 #### Catkin
 - [General overview over catkin](http://wiki.ros.org/catkin/Tutorials)
+- [Transitioning from rosbuild to catkin](http://wiki.ros.org/catkin/migrating_from_rosbuild)
 - [Detailed documentation for various catkin commands](http://docs.ros.org/api/catkin/html/howto/index.html)
 - [Catkin simple](Catkin-Simple)
 - [Parallel CMI aka. really, really fast parallel catkin](pcmi)
