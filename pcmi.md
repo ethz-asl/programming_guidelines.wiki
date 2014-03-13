@@ -12,7 +12,7 @@ We refer to your catkin_workspace as ```CATKIN_WS```, which could e.g. be locate
 
 ```
 cd $CATKIN_WS/src
-git clone git@github.com:ros/catkin.git -b parallel_cmi
+git clone https://github.com/ros/catkin.git -b parallel_cmi
 cd $CATKIN_WS
 catkin_make
 ```
