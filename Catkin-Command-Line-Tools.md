@@ -19,6 +19,9 @@ Can be found [here](http://catkin-tools.readthedocs.org/en/latest/index.html).
 
 ### How to install pcmi/catkin as part of catkin-tools:
 ```
+sudo sh -c 'echo "deb http://packages.ros.org/ros/ubuntu `lsb_release -sc` main" > /etc/apt/sources.list.d/ros-latest.list'
+sudo apt-get update
+sudo apt-get install python-catkin-tools
 cd /tmp
 git clone https://github.com/catkin/catkin_tools.git
 cd catkin_tools
