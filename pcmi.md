@@ -12,6 +12,9 @@ We refer to your catkin_workspace as ```CATKIN_WS```, which could e.g. be locate
 
 ```
 export CATKIN_WS=~/catkin_ws
+```
+After setting this variable run:
+```
 cd $CATKIN_WS/src
 git clone https://github.com/ros/catkin.git -b parallel_cmi
 cd $CATKIN_WS
