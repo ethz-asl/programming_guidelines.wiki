@@ -12,7 +12,12 @@ pcmi is part of the [catkin-tools](http://catkin-tools.readthedocs.org/en/latest
 ### Documentation of catkin-tools
 Can be found [here](http://catkin-tools.readthedocs.org/en/latest/index.html).
 
-#### To install pcmi as part of catkin-tools:
+### Good to know commands of catkin
+
+```catkin build```: Verb for building a catkin workspace <commands/catkin_build>
+```catkin list```: Verb for finding and listing information about catkin packages <commands/catkin_list>
+
+### How to install pcmi as part of catkin-tools:
 ```
 cd /tmp
 git clone https://github.com/catkin/catkin_tools.git
