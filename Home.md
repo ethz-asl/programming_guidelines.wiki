@@ -10,6 +10,12 @@
 - [Overview over catkin](http://wiki.ros.org/catkin/Tutorials)
 - [Transitioning from rosbuild to catkin](http://wiki.ros.org/catkin/migrating_from_rosbuild)
 - [Catkin command detailed documentation](http://docs.ros.org/api/catkin/html/howto/index.html)
+
+#### Catkin and python modules
+- [Catkin and python](http://docs.ros.org/groovy/api/catkin/html/howto/installing_python.html)
+- [Catkin python module installation](http://wiki.ros.org/catkin/CMakeLists.txt#Optional_Step:_Specifying_Installable_Targets)
+
+#### Catkin tools and enhancements
 - [Catkin simple](Catkin-Simple)
 - [Catkin Command Line Tools (fast parallel catkin)](Catkin-Command-Line-Tools)
 
