@@ -6,6 +6,12 @@
 - [Description of the code-review process](Code-review-process)
 - [Description of the build-server and continuous integration tests](Build-Server)
 
+#### Catkin
+- [General overview over catkin](http://wiki.ros.org/catkin/Tutorials)
+- [Detailed documentation for various catkin commands](http://docs.ros.org/api/catkin/html/howto/index.html)
+- [Catkin simple](Catkin-Simple)
+- [Parallel CMI aka. really, really fast parallel catkin](pcmi)
+
 #### The robot operating system ROS
 Nice and easy to understand tutorials to get started with ROS for beginners can be found here:
 * [ROS C++ Hello World (The Simplest ROS Tutorial)](http://jbohren.com/articles/roscpp-hello-world)
