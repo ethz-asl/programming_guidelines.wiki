@@ -6,9 +6,9 @@ Catkin simple is a set of macros that can be used in normal catkin packages. The
 * Export and installation commands are both one-liners.
 
 ## Example and Documentation
-A description of catkin simple can be found here: https://github.com/catkin/catkin_simple/blob/master/README.md
-
 A very simple example project that depends on ```sm_common``` can be found here: https://github.com/simonlynen/catkin_and_catkin_simple
+
+A description of catkin simple can be found here: https://github.com/catkin/catkin_simple/blob/master/README.md
 
 ## Installation
 We refer to your catkin_workspace as ```CATKIN_WS```, which could e.g. be located under ```~/catkin_ws```:
