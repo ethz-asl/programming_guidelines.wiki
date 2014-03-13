@@ -18,6 +18,8 @@ After setting this variable run:
 cd $CATKIN_WS/src
 git clone https://github.com/ros/catkin.git -b parallel_cmi
 cp $CATKIN_WS/src/catkin/cmake/templates/setup.sh.in devel/catkin/setup.sh
+rm -rf $CATKIN_WS/src/CMakeLists.txt
+$CATKIN_WS/src/catkin/bin/catkin_init_workspace $CATKIN_WS/src/
 cd $CATKIN_WS
 catkin_make
 ```
