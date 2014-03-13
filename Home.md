@@ -1,4 +1,4 @@
-#### Efficient programming and usability of the resulting software
+### Efficient programming and usability of the resulting software
 - [Libraries often used at the Autonomous Systems Lab](Description-of-basic-cpp-libraries)
 - [Styleguide used a the Autonomous Systems Lab](Cpp-Coding-Style-Guidelines)
 - [Auto formatter for this style-guide](Code-formatter)
@@ -6,7 +6,7 @@
 - [Code-review process](Code-review-process)
 - [Build-server and continuous integration tests](Build-Server)
 
-#### The Catkin Build System
+### The Catkin Build System
 - [Overview over catkin](http://wiki.ros.org/catkin/Tutorials)
 - [Transitioning from rosbuild to catkin](http://wiki.ros.org/catkin/migrating_from_rosbuild)
 - [Catkin command detailed documentation](http://docs.ros.org/api/catkin/html/howto/index.html)
@@ -19,10 +19,10 @@
 - [Catkin simple](Catkin-Simple)
 - [Catkin Command Line Tools (fast parallel catkin)](Catkin-Command-Line-Tools)
 
-#### Other tools for efficient development
+### Other tools for efficient development
 - [CCache a fast compiler cache](http://manpages.ubuntu.com/manpages/intrepid/man1/ccache.1.html)
 
-#### The robot operating system ROS
+### The robot operating system ROS
 Nice and easy to understand tutorials to get started with ROS for beginners can be found here:
 * [ROS C++ Hello World (The Simplest ROS Tutorial)](http://jbohren.com/articles/roscpp-hello-world)
 * [A Gentle Introduction to Catkin](http://jbohren.com/articles/gentle-catkin-intro/)
