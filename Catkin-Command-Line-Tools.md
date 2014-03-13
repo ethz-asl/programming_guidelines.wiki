@@ -15,7 +15,7 @@ Can be found [here](http://catkin-tools.readthedocs.org/en/latest/index.html).
 * ```catkin build```: Verb for building a catkin workspace <commands/catkin_build>
 * ```catkin list```: Verb for finding and listing information about catkin packages <commands/catkin_list>
 
-#### How to install pcmi/catkin as part of catkin-tools:
+#### Installing pcmi/catkin as part of catkin-tools:
 ```
 sudo apt-get install python-setuptools
 cd /tmp
