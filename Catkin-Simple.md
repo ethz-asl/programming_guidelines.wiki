@@ -1,6 +1,6 @@
 Copied from https://github.com/catkin/catkin_simple
 
-# catkin simple
+A very simple example project can be found here: https://github.com/simonlynen/catkin_and_catkin_simple
 
 This `catkin` package is designed to make the `CMakeLists.txt` of other `catkin` packages simpler.
 
