@@ -33,5 +33,5 @@ catkin build
 
 #### Debugging failing packages
 
-http://catkin-tools.readthedocs.org/en/latest/commands/catkin_build.html#debugging-with-catkin-build
+[Catkin-tools debugging documentation](http://catkin-tools.readthedocs.org/en/latest/commands/catkin_build.html#debugging-with-catkin-build)
  
