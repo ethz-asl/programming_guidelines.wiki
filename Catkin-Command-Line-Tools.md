@@ -31,7 +31,7 @@ cd $CATKIN_WS
 catkin build
 ```
 
-#### Debugging failing package builds
+#### Debugging failing packages
 
 http://catkin-tools.readthedocs.org/en/latest/commands/catkin_build.html#debugging-with-catkin-build
  
