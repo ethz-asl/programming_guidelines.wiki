@@ -4,7 +4,7 @@ Catkin can be a little slow for two reasons:
 * Catkin processes the dependencies of your workspace before starting to build the actual packages.
 * Catkin parallelizes the build of object files inside a package, but does not build packages in parallel.
 
-Parallel CMI addresses both these issues and can therefore speed up your build times significantly.
+One reason for that is that catkin creates a single make target for all packages in your source space. A new command called catkin-make-isolated builds each package in the workspace individually, calling cmake, make etc [(cmi ROS)](http://www.ros.org/reps/rep-0134.html#catkin-make-isolated-options). This is in general faster and can be parallelized better. PCMI resolves dependencies on the fly and builds packages individually and in parallel can therefore speed up your build times significantly.
 
 To install parallel cmi follow these steps:
 
