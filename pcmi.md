@@ -5,3 +5,22 @@ Catkin can be a little slow for two reasons:
 * Catkin parallelizes the build of object files inside a package, but does not build packages in parallel.
 
 Parallel CMI addresses both these issues and can therefore speed up your build times significantly.
+
+To install parallel cmi follow these steps:
+
+We refer to your catkin_workspace as ```CATKIN_WS```, which could e.g. be located under ```~/catkin_ws```:
+
+```
+cd $CATKIN_WS/src
+git clone git@github.com:ros/catkin.git -b parallel_cmi
+cd $CATKIN_WS
+catkin_make
+```
+
+From now on you can issue a parallel catkin_make by using the command ```pcmi``` where you have used catkin_make before, e.g.:
+```
+cd $CATKIN_WS
+pcmi
+```
+
+ 
