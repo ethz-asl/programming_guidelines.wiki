@@ -30,4 +30,8 @@ From now on you can issue a parallel ```catkin_make``` by using the command ```c
 cd $CATKIN_WS
 catkin build
 ```
+
+#### Debugging failing package builds
+
+http://catkin-tools.readthedocs.org/en/latest/commands/catkin_build.html#debugging-with-catkin-build
  
