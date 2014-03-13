@@ -14,8 +14,8 @@ Can be found [here](http://catkin-tools.readthedocs.org/en/latest/index.html).
 
 ### Good to know commands of catkin
 
-```catkin build```: Verb for building a catkin workspace <commands/catkin_build>
-```catkin list```: Verb for finding and listing information about catkin packages <commands/catkin_list>
+* ```catkin build```: Verb for building a catkin workspace <commands/catkin_build>
+* ```catkin list```: Verb for finding and listing information about catkin packages <commands/catkin_list>
 
 ### How to install pcmi as part of catkin-tools:
 ```
