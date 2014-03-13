@@ -1,15 +1,15 @@
 #### Efficient programming and usability of the resulting software
-- [An overview over libraries often used at the Autonomous Systems Lab](Description-of-basic-cpp-libraries)
-- [The styleguide used a the Autonomous Systems Lab](Cpp-Coding-Style-Guidelines)
+- [Libraries often used at the Autonomous Systems Lab](Description-of-basic-cpp-libraries)
+- [Styleguide used a the Autonomous Systems Lab](Cpp-Coding-Style-Guidelines)
 - [Auto formatter for this style-guide](Code-formatter)
-- [Descriptions of how to profile code](Profiling-Code)
-- [Description of the code-review process](Code-review-process)
-- [Description of the build-server and continuous integration tests](Build-Server)
+- [How to profile code](Profiling-Code)
+- [Code-review process](Code-review-process)
+- [Build-server and continuous integration tests](Build-Server)
 
 #### The Catkin Build System
-- [General overview over catkin](http://wiki.ros.org/catkin/Tutorials)
+- [Overview over catkin](http://wiki.ros.org/catkin/Tutorials)
 - [Transitioning from rosbuild to catkin](http://wiki.ros.org/catkin/migrating_from_rosbuild)
-- [Detailed documentation for various catkin commands](http://docs.ros.org/api/catkin/html/howto/index.html)
+- [Catkin command detailed documentation](http://docs.ros.org/api/catkin/html/howto/index.html)
 - [Catkin simple](Catkin-Simple)
 - [Parallel CMI aka. really, really fast parallel catkin](pcmi)
 
