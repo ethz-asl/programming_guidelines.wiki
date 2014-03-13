@@ -22,5 +22,4 @@ From now on you can issue a parallel catkin_make by using the command ```pcmi```
 cd $CATKIN_WS
 pcmi
 ```
-
  
