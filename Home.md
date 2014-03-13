@@ -7,6 +7,7 @@
 - [Build-server and continuous integration tests](Build-Server)
 
 ### The Catkin Build System
+#### Getting started and building packages
 - [Overview over catkin](http://wiki.ros.org/catkin/Tutorials)
 - [Transitioning from rosbuild to catkin](http://wiki.ros.org/catkin/migrating_from_rosbuild)
 - [Catkin command detailed documentation](http://docs.ros.org/api/catkin/html/howto/index.html)
