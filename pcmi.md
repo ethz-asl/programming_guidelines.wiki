@@ -17,8 +17,8 @@ After setting this variable run:
 ```
 cd $CATKIN_WS/src
 git clone https://github.com/ros/catkin.git -b parallel_cmi
-cd $CATKIN_WS
 cp $CATKIN_WS/src/catkin/cmake/templates/setup.sh.in devel/catkin/setup.sh
+cd $CATKIN_WS
 catkin_make
 ```
 
