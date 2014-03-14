@@ -10,6 +10,7 @@
 #### Getting started and building packages
 - [Overview over catkin](http://wiki.ros.org/catkin/Tutorials)
 - [Transitioning from rosbuild to catkin](http://wiki.ros.org/catkin/migrating_from_rosbuild)
+- [Rosmake to catkin migration script](http://wiki.ros.org/catkin/migrating_from_rosbuild#Migration_Help_-_.22Catkinize.22_Scripts)
 - [Catkin command detailed documentation](http://docs.ros.org/api/catkin/html/howto/index.html)
 
 #### Catkin and python modules
