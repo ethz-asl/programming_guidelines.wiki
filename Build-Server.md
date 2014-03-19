@@ -76,3 +76,27 @@ You can now see a couple of additional tools, by selecting their summary pages f
 * **Compiler Warnings**: The number of compiler warnings and history thereof.
 * **Open Tasks**: The code-base is automatically crawled for comments including ```TODO``` or ```FIXME``` and these are then summarized.
 * **Cpp-check**: A static analysis is run on the code to identify common problems. E.g. null-ptr dereferencing, undefined value usage etc.
+
+
+### Creating new jobs
+The best thing is to copy existing jobs.
+
+1. Go to the main Jenkins page http://129.132.38.183:8080/
+2. Click the button on the top right to log in.
+3. Click on "new item" from the menu on the left.
+4. Give an item name (job-name == usually the repository name)
+5. Click "Copy existing job"
+6. Enter one of the following names:
+  * ethzasl_msf for a catkin or rosbuild based project
+  * libnabo for a pure cmake build project or any other build-system
+7. Click ok to create the job.
+8. In the newly created project adjust the "github project" URL.
+9. Under "Source Code Management" set the URL of the repository. (e.g. SSH git link).
+10. Under "Build" adjust the "Execute Shell" command:
+```
+~/continuous_integration/run_build.sh 
+    --dependencies="git@github.com:ethz-asl/asctec_mav_framework_devel.git" 
+    --packages="msf_core msf_updates"
+```
+* dependencies (optional) You can list a **space** separated lists of github repositories which your project depends on. These repositories are checkout out at the master branch and included in the build. This is required if your repository has dependencies on other projects, because otherwise the workspace will contain only your package.
+* packages (optional) You can list a space separated list of packages you want to build instead of just building all packages. This invokes ```rosbuild your_packages``` or ```catkin_make --pkg your_packages``` respectively.
