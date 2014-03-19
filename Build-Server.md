@@ -100,3 +100,6 @@ The best thing is to copy existing jobs.
 ```
 * dependencies (optional) You can list a **space** separated lists of github repositories which your project depends on. These repositories are checkout out at the master branch and included in the build. This is required if your repository has dependencies on other projects, because otherwise the workspace will contain only your package.
 * packages (optional) You can list a space separated list of packages you want to build instead of just building all packages. This invokes ```rosbuild your_packages``` or ```catkin_make --pkg your_packages``` respectively.
+
+### Administration
+http://wiki.asl.ethz.ch/index.php/Server_Configuration#Build_Server
