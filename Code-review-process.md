@@ -19,6 +19,7 @@ Test and verify your changes.
 
 ##### Brief description:
 **As an author of a change:**
+* Commit your changes and push them to github: ```git push -u feature/map_database_serialization```
 * Issue a pull-request on github: [creating-a-pull-request](https://help.github.com/articles/creating-a-pull-request)
 * Ask your co-students or supervisor to review the code.
 * Incorporate the comments and ask the reviewer to have another look after you incorporated the changes.
