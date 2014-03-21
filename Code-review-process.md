@@ -31,4 +31,4 @@ Test and verify your changes.
 * Look for memory-leaks, algorithmic errors, inefficiencies, indexing errors to name a few.
 * Request changes for bugs, inefficient code etc.
 * Approve the changes. (a common comment is "this lgtm" (this looks good to me)).
-* The **pull-request proposer** now merges the code, whe she/he is ready. (the author not the reviewer decides when to everything is ready for the merge).
+* The **pull-request proposer** now merges the code, when she/he is ready. (the author not the reviewer decides when to everything is ready for the merge).
