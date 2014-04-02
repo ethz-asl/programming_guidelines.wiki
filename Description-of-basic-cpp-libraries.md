@@ -13,10 +13,11 @@
 
 ### Kindr
 
-[bitbucket.org/ethz-asl-lr/c_kindr.git](http://bitbucket.org/ethz-asl-lr/c_kindr.git)
+[https://github.com/ethz-asl/kindr](https://github.com/ethz-asl/kindr)
 
 * Kinematics library
-* [Cheatsheet](https://bitbucket.org/ethz-asl-lr/c_kindr/src/458f00efc5724dc34429cc70707324d318b829b8/doc/cheatsheet/cheatsheet_latest.pdf?at=master)
+* [Documentation](http://ethz-asl-lr.bitbucket.org/kindr)
+* [Cheatsheet](https://github.com/ethz-asl/kindr/raw/master/doc/cheatsheet/cheatsheet_latest.pdf)
 
 ### gTest
 
