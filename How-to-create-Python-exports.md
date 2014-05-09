@@ -178,7 +178,7 @@ True
 
 # Some under-documented syntax hints for tricky cases
 
-Note that there are some tricky cases. For example, if you are using ```numpy_eigen```, you cannot pass an matrix into C++ by reference. Below are some hints for how to deal with tricky cases. Most of these were taken from the tutorials above or from experience.
+Note that there are some tricky cases. For example, if you are using ```numpy_eigen```, you cannot pass an matrix into C++ by reference (const references are okay but modifying a matrix or vector reference argument will not work). Below are some hints for how to deal with tricky cases. Most of these were taken from the tutorials above or from experience.
 
 ## Document a non-default constructor
 ```c++
