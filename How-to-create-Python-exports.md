@@ -28,4 +28,12 @@ This structure looks like this.
 +-- python
 |   +-- robot_awesome    <-- Python initialization files go in here
 ```
-# Step 2. Create the basic files
+# Step 2. Create the files needed
+
+## package.xml
+
+## CMakeLists.txt
+
+## module.cpp
+
+## __init__.py
