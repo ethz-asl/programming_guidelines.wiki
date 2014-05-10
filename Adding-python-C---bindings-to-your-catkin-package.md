@@ -1,4 +1,4 @@
-So you have a great C++ library and you want to run some experiments and make some plots. Don't develop new code to export CSV files, don't fire up MATLAB, export your library to Python!
+So you have a great C++ library and you want to run some experiments and make some plots. Don't develop new code to export CSV files, don't fire up MATLAB, export your library to python!
 
 # Prerequisites
 
@@ -8,7 +8,7 @@ This tutorial assumes the following:
 
 # Step 1. Create a new package
 
-We generally don't like to mix pure C++ code with the code that exports the Python interface. The first thing we usually do is create a new package. In this tutorial, I'm going to assume that you have a C++ package called ```robot_awesome```. We will therefore call our python export package ```robot_awesome_python```.
+We generally don't like to mix pure C++ code with the code that exports the python interface. The first thing we usually do is create a new package. In this tutorial, I'm going to assume that you have a C++ package called ```robot_awesome```. We will therefore call our python export package ```robot_awesome_python```.
 
 So, go to your catkin workspace and create the package directory structure:
 
@@ -24,9 +24,9 @@ mkdir -p python/robot_awesome
 This structure looks like this.
 ```
 .
-+-- src    <-- C++ wrapper .cpp files go in here
++-- src                  <-- C++ wrapper .cpp files go in here
 +-- python
-|   +-- robot_awesome    <-- Python initialization files go in here
+|   +-- robot_awesome    <-- python initialization files go in here
 ```
 # Step 2. Create the files needed
 
@@ -51,7 +51,7 @@ The ```package.xml``` file identifies this as a catkin project
   <build_depend>numpy_eigen</build_depend>
 </package>
 ```
-The dependency on ```python_module``` gets us a handy CMake macro that we will use next. The dependency on ```numpy_eigen``` allows us to communicate matrices across the Python C++ border.
+The dependency on ```python_module``` gets us a handy CMake macro that we will use next. The dependency on ```numpy_eigen``` allows us to communicate matrices across the python C++ border.
 
 ## CMakeLists.txt
 
