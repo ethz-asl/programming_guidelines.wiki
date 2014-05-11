@@ -65,7 +65,7 @@ find_package(catkin_simple REQUIRED)
 catkin_simple()
 
 # Set up the python exports.
-SET(PY_PROJECT_NAME ${PROJECT_NAME)
+SET(PY_PROJECT_NAME ${PROJECT_NAME})
 SET(PY_PACKAGE_DIR python/robot_awesome)
 
 add_python_export_library(${PY_PROJECT_NAME} ${PY_PACKAGE_DIR}
