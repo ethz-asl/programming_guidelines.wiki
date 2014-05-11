@@ -22,7 +22,14 @@ Go to ```~/.config/catkin/verb_aliases``` and add a file called ```01-asl-aliase
 bmd: build --merge-devel
 build-md: build --merge-devel
 ```
-This defines two new aliases that will run ```build --merge-devel``` for you.
+This defines two new aliases that will run ```build --merge-devel``` for you if you type
+```
+catkin bmd
+```
+or
+```
+catkin build-md
+```
 #### Installing pcmi/catkin as part of catkin-tools:
 ```
 sudo apt-get install python-setuptools
