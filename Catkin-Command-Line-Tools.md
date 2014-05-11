@@ -15,6 +15,14 @@ Can be found [here](http://catkin-tools.readthedocs.org/en/latest/index.html).
 * ```catkin build```: Verb for building a catkin workspace <commands/catkin_build>
 * ```catkin list```: Verb for finding and listing information about catkin packages <commands/catkin_list>
 
+#### Adding command aliases
+We advocate the use of ```--merge-devel``` whenever using catkin-tools but it can be annoying to type this all the time. Thankfully, catkin tools has a mechanism for adding command aliases.
+Go to ```~/.config/catkin/verb_aliases``` and add a file called ```01-asl-aliases.yaml```. Add the following text:
+```
+bmd: build --merge-devel
+build-md: build --merge-devel
+```
+This defines two new aliases that will run ```build --merge-devel``` for you.
 #### Installing pcmi/catkin as part of catkin-tools:
 ```
 sudo apt-get install python-setuptools
@@ -34,4 +42,3 @@ catkin build
 #### Debugging failing packages
 
 [Catkin-tools debugging documentation](http://catkin-tools.readthedocs.org/en/latest/commands/catkin_build.html#debugging-with-catkin-build)
- 
