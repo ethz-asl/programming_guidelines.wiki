@@ -49,6 +49,7 @@ The ```package.xml``` file identifies this as a catkin project
 
   <build_depend>python_module</build_depend>
   <build_depend>numpy_eigen</build_depend>
+  <build_depend>eigen_catkin</build_depend>
 </package>
 ```
 The dependency on ```python_module``` gets us a handy CMake macro that we will use next. The dependency on ```numpy_eigen``` allows us to communicate matrices across the python C++ border.
@@ -69,20 +70,18 @@ SET(PY_PROJECT_NAME ${PROJECT_NAME})
 SET(PY_PACKAGE_DIR python/robot_awesome)
 
 add_python_export_library(${PY_PROJECT_NAME} ${PY_PACKAGE_DIR}
-  src/SplinePython.cpp
-  src/BSplinePython.cpp
-  src/DiffManifoldBSplinePython.cpp
-  src/BSplinePosePython.cpp
+  src/module.cpp
 )
 
 cs_install()
 cs_export()
 ```
 
-There are three things to note here:
+There are a few things to note here:
 1. The variable ```PY_PACKAGE_DIR``` points to the directory you created in step 1. This is the directory that you will have your ```__init__.py``` file in for initializing the python module. 
 2. The variable ```PY_PROJECT_NAME``` defines the final name of your library file. It is extremely important to remember this name as it will be used in the next step.
 3. The ```add_python_export_library()``` function makes sure that your package gets installed correctly together with the pure python part (in ```PY_PACKAGE_DIR```) and the C++ binding part (the library specified by ```PY_PROJECT_NAME```).
+4. The ```add_python_export_library()``` includes a list of source files to be compiled into your python library. Here we just have module.cpp but larger libraries will have many source files.
 
 ## src/module.cpp
 
