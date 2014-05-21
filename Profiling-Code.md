@@ -1,6 +1,8 @@
 ### GProf: non intrusive overall timing.
 
 Official doc with information about how to interpret the output: http://google-perftools.googlecode.com/svn/trunk/doc/cpuprofile.html
+
+#### Short documentation:
 Install google performance tools:
 ```
 sudo apt-get install google-perftools
