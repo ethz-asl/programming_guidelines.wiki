@@ -48,7 +48,7 @@ The build-server job overview looks like this:
 ### Automatically triggered builds for pull-requests
 * When you send a pull-request ([Code-review-process](https://github.com/ethz-asl/programming_guidelines/wiki/Code-review-process)) to a repository which is integrated to the build-server, a build will be automatically triggered.
 * Whenever you push a new commit to a branch where there is a pull-request opened already, this new commit will be automatically build.
-* To manually rebuild the last commit of a pull-request, add the following comment to the pull-request: ```Jenkins test this please``` using the commenting function at the pull-request page.
+* To manually rebuild the last commit of a pull-request, add the following comment to the pull-request: ```Jenkins, test this please.``` using the commenting function at the pull-request page.
 
 The status of a build is marked in two ways:
 
