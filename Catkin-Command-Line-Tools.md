@@ -43,7 +43,7 @@ sudo python setup.py install
 From now on you can issue a parallel ```catkin_make``` by using the command ```catkin build``` where you have used ```catkin_make``` before, e.g.:
 ```
 cd $CATKIN_WS
-catkin build
+catkin build --merge-devel
 ```
 
 #### Debugging failing packages
