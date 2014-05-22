@@ -31,5 +31,5 @@ Nice and easy to understand tutorials to get started with ROS for beginners can 
 * [A Gentle Introduction to Catkin](http://jbohren.com/articles/gentle-catkin-intro/)
 * [Building Modular ROS Packages](http://jbohren.com/articles/modular-ros-packages/)
 
-Solving Problems:
+### Solving Problems:
 * A good starting point is the website http://answers.ros.org
