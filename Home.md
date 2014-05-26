@@ -18,8 +18,9 @@
 - [Catkin and python](http://docs.ros.org/groovy/api/catkin/html/howto/installing_python.html)
 - [Catkin python module installation](http://wiki.ros.org/catkin/CMakeLists.txt#Optional_Step:_Specifying_Installable_Targets)
 
-#### Catkin tools and enhancements
+#### Catkin simple and catkin build
 - [Catkin simple](Catkin-Simple)
+- [Catkin Simple solutions to common issues](Solutions to common issues)
 - [Catkin Command Line Tools (fast parallel catkin)](Catkin-Command-Line-Tools)
 
 ### Other tools for efficient development
