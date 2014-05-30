@@ -27,7 +27,7 @@ In "C/C++ General"->"Paths and Symbols", tab "Symbols", add \_\_GXX_EXPERIMENTAL
 
 Go to "C/C++ General"->"Preprocessor Includes", "Providers" tab. Check "CDT GCC Build Output Parser" and "CDT GCC Built-in Compiler Settings" and verify that you "Use global provider shared between projects" in both. "Apply" and "OK". 
 
-Hitting Ctrl+B should now build your project. You should see a folder "Includes" appear in your project. If there is nothing to build, modify and save a file and re-build. Erroneous error messages should from now on disappear the more you build and the more project files you open.
+The next step is now to completely rebuild your project, so that eclipse can parse include directories from build commands. Right-click your project and select "Clean Project". Then right click again and "Build Project" or hit Ctrl+B. Rebuilding the entire project is not necessary if you can put up with missing include resolves for a while - the more files you compile, though, the more they will go away. Note that you could still have missing include resolves in your test files until you also compile those from within eclipse - see below.
 
 At this point you should probably make sure that git ignores the eclipse configuration files. In your package, append to .gitignore (create if nonexistent):
 ```
