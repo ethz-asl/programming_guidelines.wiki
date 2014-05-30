@@ -23,6 +23,9 @@
 - [Catkin Simple solutions to common issues](Solutions to common issues)
 - [Catkin Command Line Tools (fast parallel catkin)](Catkin-Command-Line-Tools)
 
+#### IDE integration
+- [Eclipse](Catkin-Eclipse)
+
 ### Other tools for efficient development
 - [CCache a fast compiler cache](http://manpages.ubuntu.com/manpages/intrepid/man1/ccache.1.html)
 
