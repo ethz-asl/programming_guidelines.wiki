@@ -23,7 +23,7 @@ Right-click the project and go to Properties->"C/C++ Build". In the "Builder Set
 
 In "C/C++ Build"->Environment add a variable VERBOSE with value 1, add to all configurations. "Apply"
 
-In "C/C++ General"->"Paths and Symbols", tab "Symbols", add __GXX_EXPERIMENTAL_CXX0X__ with no value, "Apply".
+In "C/C++ General"->"Paths and Symbols", tab "Symbols", add \_\_GXX_EXPERIMENTAL_CXX0X\_\_ with no value, "Apply".
 
 Go to "C/C++ General"->"Preprocessor Includes", "Providers" tab. Check "CDT GCC Build Output Parser" and "CDT GCC Built-in Compiler Settings" and verify that you "Use global provider shared between projects" in both. "Apply" and "OK". 
 
