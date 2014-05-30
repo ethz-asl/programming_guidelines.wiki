@@ -23,6 +23,8 @@ Right-click the project and go to Properties->"C/C++ Build". In the "Builder Set
 
 In "C/C++ Build"->Environment add a variable VERBOSE with value 1, add to all configurations. "Apply"
 
+In "C/C++ General"->"Paths and Symbols", tab "Symbols", add __GXX_EXPERIMENTAL_CXX0X__ with no value, "Apply".
+
 Go to "C/C++ General"->"Preprocessor Includes", "Providers" tab. Check "CDT GCC Build Output Parser" and "CDT GCC Built-in Compiler Settings" and verify that you "Use global provider shared between projects" in both. "Apply" and "OK". 
 
 Hitting Ctrl+B should now build your project. You should see a folder "Includes" appear in your project. If there is nothing to build, modify and save a file and re-build. Erroneous error messages should from now on disappear the more you build and the more project files you open.
