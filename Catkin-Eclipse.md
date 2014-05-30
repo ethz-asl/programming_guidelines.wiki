@@ -35,3 +35,16 @@ At this point you should probably make sure that git ignores the eclipse configu
 .project
 .settings
 ```
+
+## Running tests from within eclipse
+
+In /usr/local/bin create a file "run-catkin-tests" with the following contents:
+```
+#!/bin/bash
+
+source /opt/ros/hydro/setup.bash
+make run_tests
+```
+Then, in your project properties, go to "C/C++ Build" and click "Manage Configurations". Add a configuration "Tests" that copies the settings from default. Switch to that configuration and under "Builder Settings" set your custom build command to "run-catkin-tests". In "Behaviour", disable the parallel build (if enabled). "Apply" and "OK".
+
+You can now launch the unit tests by selecting "Tests" in the drop-down menu next to the hammer-shaped icon in the eclipse toolbar.
