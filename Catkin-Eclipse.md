@@ -20,7 +20,7 @@ In order to generally compile (especially after changes to CMakeLists or when ru
 #!/bin/bash
 
 source /opt/ros/hydro/setup.bash
-make
+make VERBOSE=1 -j8
 ```
 In the same folder, create "eclipsemake-tests" with `make run-tests` instead of just `make`.
 
