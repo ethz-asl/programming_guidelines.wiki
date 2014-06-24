@@ -22,7 +22,7 @@ In order to generally compile (especially after changes to CMakeLists or when ru
 source /opt/ros/hydro/setup.bash
 make VERBOSE=1 -j8
 ```
-In the same folder, create "eclipsemake-tests" with `make run-tests` instead of just `make`.
+In the same folder, create "eclipsemake-tests" with `run-tests` appended to the `make` command. To make both files executable, run `sudo chmod +x /usr/local/bin/eclipsemake*`
 
 ## Adding a catkin package as project to eclipse
 
@@ -30,7 +30,7 @@ Reminder: This guide is tailored to the [catkin command line tools](Catkin-Comma
 
 File->New->Project... , C/C++->"Makefile Project with Existing Code" , "Next", enter a name and browse to your package location in "Existing Code Location", hit Finish
 
-Right-click the project and go to Properties->"C/C++ Build". In the "Builder Settings" Tab, set the custom build command to `eclipsemake` and change the "Build directory" to the folder corresponding to your package in the catkin build folder (typically ~/catkin_ws/build/\<project name\>). You may also want to check "Enable parallel build" in the "Behavior" tab. "Apply".
+Right-click the project and go to Properties->"C/C++ Build". In the "Builder Settings" Tab, set the custom build command to `eclipsemake` and change the "Build directory" to the folder corresponding to your package in the catkin build folder (typically ~/catkin_ws/build/\<project name\>). "Apply".
 
 In "C/C++ Build"->Environment add a variable VERBOSE with value 1, add to all configurations. "Apply"
 
@@ -49,6 +49,6 @@ At this point you should probably make sure that git ignores the eclipse configu
 
 ## Running tests from within eclipse
 
-In your project properties, go to "C/C++ Build" and click "Manage Configurations". Add a configuration "Tests" that copies the settings from default. Switch to that configuration and under "Builder Settings" set your custom build command to "eclipsemake-tests". In "Behaviour", disable the parallel build (if enabled). "Apply" and "OK".
+In your project properties, go to "C/C++ Build" and click "Manage Configurations". Add a configuration "Tests" that copies the settings from default. Switch to that configuration and under "Builder Settings" set your custom build command to "eclipsemake-tests". "Apply" and "OK".
 
 You can now launch the unit tests by selecting "Tests" in the drop-down menu next to the hammer-shaped icon in the eclipse toolbar.
