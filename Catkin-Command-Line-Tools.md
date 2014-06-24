@@ -15,8 +15,13 @@ Can be found [here](http://catkin-tools.readthedocs.org/en/latest/index.html).
 * ```catkin build```: Verb for building a catkin workspace <commands/catkin_build>
 * ```catkin list```: Verb for finding and listing information about catkin packages <commands/catkin_list>
 
-#### Adding command aliases
-We advocate the use of ```--merge-devel``` whenever using catkin-tools but it can be annoying to type this all the time. Thankfully, catkin tools has a mechanism for adding command aliases.
+#### Adding command aliases 
+_THIS IS PARTIALLY OUTDATED : since https://github.com/catkin/catkin_tools/commit/518a2867b09a1020a1299e9736df04dc89d9466a there is no '--merge-devel' option anymore. Instead it is the default behavior! Of course there is still the possibility to add verbs like explained below but for the particular example there is no reason/user anymore!_
+
+We advocate the use of ```--merge-devel``` whenever using catkin-tools but it can be annoying to type this all the time.
+
+
+Thankfully, catkin tools has a mechanism for adding command aliases.
 Go to ```~/.config/catkin/verb_aliases``` and add a file called ```01-asl-aliases.yaml```. Add the following text:
 ```
 bmd: build --merge-devel
