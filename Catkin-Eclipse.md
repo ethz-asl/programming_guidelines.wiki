@@ -20,7 +20,7 @@ In order to generally compile (especially after changes to CMakeLists or when ru
 #!/bin/bash
 
 source /opt/ros/hydro/setup.bash
-make VERBOSE=1 -j8
+make "$@" VERBOSE=1 -j8
 ```
 In the same folder, create "eclipsemake-tests" with `run-tests` appended to the `make` command. To make both files executable, run `sudo chmod +x /usr/local/bin/eclipsemake*`
 
