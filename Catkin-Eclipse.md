@@ -16,7 +16,6 @@ ${COMMAND} -E -P -v -dD -std=c++11 "${INPUTS}"
 ## Compilation scripts
 
 In order to generally compile (especially after changes to CMakeLists or when running tests), we need to source the ROS setup script. In order for eclipse to do that when building, the simplest way is to call custom scripts. Create a file "/usr/local/bin/eclipsemake" with the following contents:
-<pre class="caption">/usr/local/bin/eclipsemake</pre>
 ```
 #!/bin/bash
 
