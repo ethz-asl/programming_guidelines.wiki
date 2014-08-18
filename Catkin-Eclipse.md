@@ -8,7 +8,7 @@ We first need to tweak Eclipse to recognize includes from the compilation comman
 ```
 (.*gcc)|(.*[gc]\+\+)|(.*clang)
 ```
-This will help Eclipse CDT recognize compiler calls that also contain the path to the compiler. Then, in "CDT GCC Built-in Compiler Settings [ Shared ]" add the "-std=c++11" flag to obtain e.g.:
+This will help Eclipse CDT recognize compiler calls that also contain the path to the compiler. On same page check "Project" for "Container to keep discovered entries". Then, in "CDT GCC Built-in Compiler Settings [ Shared ]" add the "-std=c++11" flag to obtain e.g.:
 ```
 ${COMMAND} -E -P -v -dD -std=c++11 "${INPUTS}"
 ```
