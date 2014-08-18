@@ -92,7 +92,8 @@ The best thing is to copy existing jobs.
 7. Click ok to create the job.
 8. In the newly created project adjust the "github project" URL.
 9. Under "Source Code Management" set the URL of the repository. (e.g. SSH git link).
-10. Under "Build" adjust the "Execute Shell" command:
+10. Under "Additional Behaviours" adjust the "Local subdirectory for repo" option.
+11. Under "Build" adjust the "Execute Shell" command:
 ```
 ~/continuous_integration/run_build.sh 
     --dependencies="git@github.com:ethz-asl/asctec_mav_framework_devel.git" 
