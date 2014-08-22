@@ -54,6 +54,16 @@ At this point you should probably make sure that git ignores the eclipse configu
 .settings
 ```
 
+## Copy settings from one project to another (fresh one)
+You can you the experimental https://github.com/ethz-asl/programming_guidelines/blob/master/eclipse-tools/eclipseProjectMigrator to copy eclipse project settings (stored in the files above) among projects of a common catkin workspace (!). 
+To copy from project A to project B (possibly creating B) to save the manual project setup above for B just use :   
+``` 
+eclipseProjectMigrator <A_PATH> <B_PATH>
+```
+preferably from within you CATKIN_WORKSPACE/src folder. 
+
+_Warning_: it is using a very simple approach (basically copying files while replacing names and paths) and is not much tested.
+
 ## Running tests from within eclipse
 
 In your project properties, go to "C/C++ Build" and click "Manage Configurations". Add a configuration "Tests" that copies the settings from default. Switch to that configuration and under "Builder Settings" set your custom build command to "eclipsemake-tests". "Apply" and "OK".
