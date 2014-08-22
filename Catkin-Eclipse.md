@@ -55,7 +55,7 @@ At this point you should probably make sure that git ignores the eclipse configu
 ```
 
 ## Copy settings from one project to another (fresh one)
-You can you the experimental https://github.com/ethz-asl/programming_guidelines/blob/master/eclipse-tools/eclipseProjectMigrator to copy eclipse project settings (stored in the files above) among projects of a common catkin workspace (!). 
+You can use the experimental https://github.com/ethz-asl/programming_guidelines/blob/master/eclipse-tools/eclipseProjectMigrator to copy eclipse project settings (stored in the files above) among projects of a common catkin workspace (!). 
 To copy from project A to project B (possibly creating B) to save the manual project setup above for B just use :   
 ``` 
 eclipseProjectMigrator <A_PATH> <B_PATH>
