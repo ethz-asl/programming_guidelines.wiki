@@ -48,7 +48,7 @@ Command | Function
 ## Refactor
 Command | Function
 ---|---
-Cmd-Alt-R | Rename a method
+`Cmd-Alt-R` | Rename a method
 
 # Install
 * CMakeEd for CMake: http://cmakeed.sourceforge.net/eclipse/
