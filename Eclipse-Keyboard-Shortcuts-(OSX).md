@@ -1,5 +1,11 @@
 # Shortcuts
 [Source](http://www.vogella.com/tutorials/EclipseShortcuts/article.html)
+
+## #1 need to know:
+
+Command | Function
+---|---
+`Cmd-Shift-L` | Show shortcuts
 ## Navigation
 
 Command | Function
@@ -32,7 +38,7 @@ Command | Function
 
 Command | Function
 ---|---
-`Cmd-shift-L` | Show shortcuts
+`Cmd-Shift-L` | Show shortcuts
 `Cmd-B` | Build
 `Cmd-O` | Open a file explorer for the current file
 `Cmd-E` | Browser of all files open
