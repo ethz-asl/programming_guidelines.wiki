@@ -600,7 +600,32 @@ int getValue()   // NOT: getValue()
   :
 }
 ```
-If not exlicitly listed, C++ implies int return value for functions. A programmer must never rely on this feature, since this might be confusing for programmers not aware of this artifact.
+If not explicitly listed, C++ implies int return value for functions. A programmer must never rely on this feature, since this might be confusing for programmers not aware of this artifact.
+###68b. Unused function parameters should have a name comment instead of a name
+```c++
+int foo(int usedParameter, int /*unusedParameter*/)
+{
+  return usedParameter;
+}
+```
+This declares in a portable way that this parameter is consciously unused and allows to enable compiler warnings for unused parameters that help to find accidentally unused parameters.
+
+If the parameter's use is _dependent on preprocessor macros_ this solution is not applicable. 
+This happens for example when the parameter is used only in a assertion, which is removed in release builds.
+In that case a commented fake usage is recommended:
+```c++
+int foo(std::string possibly UsedParameter)
+{
+  static_cast<void>(possiblyUsedParameter); // possiblyUsedParameter is used only when NDEBUG is not defined
+
+  ...
+#ifndef NDEBUG
+  std::cout << conditionallyUsed << std::endl;
+#endif
+}
+```
+[Discussion](https://github.com/ethz-asl/programming_styleguide/issues/17)
+
 ###69. goto should not be used.
 Goto statements violate the idea of structured code. Only in some very few cases (for instance breaking out of deeply nested structures) should goto be considered, and only if the alternative structured counterpart is proven to be less readable.
 
@@ -611,7 +636,7 @@ Goto statements violate the idea of structured code. Only in some very few cases
 
 ##6.3 Use doxygen to document at least all public interfaces
 
-##6.1 Auto Formatting of Indentiations
+##6.1 Auto Formatting of Indentations
 A discussion about the code formatter can be found here: [Formatter](https://github.com/ethz-asl/programming_styleguide/issues/8)
 
 ###71. Basic indentation should be 2.
@@ -741,7 +766,7 @@ catch (Exception& exception) {
   statements;
 }
 ```
-This follows partly from the general block rule above. The discussion about closing brackets for if-else statements apply to the try-catch statments.
+This follows partly from the general block rule above. The discussion about closing brackets for if-else statements apply to the try-catch statements.
 ###82. Single statement if-else, for or while statements can be written without brackets.
 ```c++
 if (condition)
@@ -770,7 +795,7 @@ This makes it easier to spot function names within a file since they all start i
 - C++ reserved words should be followed by a white space. 
 - Commas should be followed by a white space. 
 - Colons should be surrounded by white space. 
-- Semicolons in for statments should be followed by a space character.
+- Semicolons in for statements should be followed by a space character.
 ```c++
 
 a = (b + c) * d; // NOT: a=(b+c)*d
