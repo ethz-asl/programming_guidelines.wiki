@@ -37,7 +37,7 @@ Reminder: This guide is tailored to the [catkin command line tools](Catkin-Comma
 
 File->New->Project... , C/C++->"Makefile Project with Existing Code" , "Next", enter a name and browse to your package location in "Existing Code Location", hit Finish
 
-Right-click the project and go to Properties->"C/C++ Build". In the "Builder Settings" Tab, set the custom build command to `eclipsemake` and change the "Build directory" to the folder corresponding to your package in the catkin build folder (typically ~/catkin_ws/build/\<project name\>). "Apply".
+Right-click the project and go to Properties->"C/C++ Build". In the "Builder Settings" Tab, set the custom build command to `eclipsemake` and change the "Build directory" to the folder corresponding to your package in the catkin build folder (typically `/home/<username>/catkin_ws/build/\<project name\>`). "Apply". (**Note**: Make sure not to use `~` instead of `/home/<username>`)
 
 In "C/C++ Build"->Environment add a variable VERBOSE with value 1, add to all configurations. "Apply"
 
