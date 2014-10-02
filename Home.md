@@ -25,6 +25,7 @@
 
 #### IDE integration
 - [Eclipse](Catkin-Eclipse)
+- [Eclipse Increase Heap Size](Eclipse-Increase-Heap-Size)
 
 ### Other tools for efficient development
 - [CCache a fast compiler cache](http://manpages.ubuntu.com/manpages/intrepid/man1/ccache.1.html)
