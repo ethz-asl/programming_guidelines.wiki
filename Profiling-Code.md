@@ -7,11 +7,11 @@ Install google performance tools:
 
 **Ubuntu**
 ```bash
-sudo apt-get install google-perftools
+sudo apt-get install google-perftools graphviz
 ```
 **OSX**
 ```bash
-brew install google-perftools
+brew install google-perftools graphviz
 ```
 
 Then when you run your code, you need to define CPUPROFILE and LD_PRELOAD
