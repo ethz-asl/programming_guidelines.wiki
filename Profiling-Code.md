@@ -27,8 +27,13 @@ CPUPROFILE=/tmp/my_executable.prof DYLD_INSERT_LIBRARIES=/usr/local/Cellar/googl
 
 Finally, generate the call-graph pdf:
 
-```
+**Ubuntu**
+```bash
 google-pprof --pdf my_executable /tmp/my_executable.prof > my_executable_profiling.pdf
+```
+**OSX**
+```
+pprof --pdf my_executable /tmp/my_executable.prof > my_executable_profiling.pdf
 ```
 
 The call graph then looks like:
