@@ -4,6 +4,7 @@ Official doc with information about how to interpret the output: http://google-p
 
 #### Short documentation:
 Install google performance tools:
+
 **Ubuntu**
 ```bash
 sudo apt-get install google-perftools
@@ -21,7 +22,7 @@ CPUPROFILE=/tmp/my_executable.prof LD_PRELOAD=/usr/lib/libprofiler.so.0 ./my_exe
 ```
 **OSX**
 ```bash
-CPUPROFILE=/tmp/my_executable.prof LD_PRELOAD=/usr/local/Cellar/google-perftools/2.1/lib/libprofiler.dylib ./my_executable
+CPUPROFILE=/tmp/my_executable.prof DYLD_INSERT_LIBRARIES=/usr/local/Cellar/google-perftools/2.1/lib/libprofiler.dylib ./my_executable
 ```
 
 Finally, generate the call-graph pdf:
