@@ -4,14 +4,24 @@ Official doc with information about how to interpret the output: http://google-p
 
 #### Short documentation:
 Install google performance tools:
-```
+**Ubuntu**
+```bash
 sudo apt-get install google-perftools
+```
+**OSX**
+```bash
+brew install google-perftools
 ```
 
 Then when you run your code, you need to define CPUPROFILE and LD_PRELOAD
 
-```
+**Ubuntu**
+```bash
 CPUPROFILE=/tmp/my_executable.prof LD_PRELOAD=/usr/lib/libprofiler.so.0 ./my_executable
+```
+**OSX**
+```bash
+CPUPROFILE=/tmp/my_executable.prof LD_PRELOAD=/usr/local/Cellar/google-perftools/2.1/lib/libprofiler.dylib ./my_executable
 ```
 
 Finally, generate the call-graph pdf:
