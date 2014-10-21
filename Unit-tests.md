@@ -22,4 +22,10 @@ Use the latter to only run the specified test.
 
 ## Naming convention
 
+* Keep all test-related source code in a folder called `test` in your package root.
+* Make a separate test file for each class that you test.
+* For the [test case name](https://code.google.com/p/googletest/wiki/Primer#Simple_Tests), use the name of the tested class, suffixed by `Test`
+* Use the same naming convention for [fixtures](https://code.google.com/p/googletest/wiki/Primer#Test_Fixtures:_Using_the_Same_Data_Configuration_for_Multiple_Te) that are **local** to the test file
+* For fixtures that are shared between different test files, use the suffix `Fixture` instead.
+
 ## Eigen checks
