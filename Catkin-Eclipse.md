@@ -19,14 +19,14 @@ In order to generally compile (especially after changes to CMakeLists or when ru
 ```
 #!/bin/bash
 
-source /opt/ros/hydro/setup.bash
+source /opt/ros/indigo/setup.bash
 make "$@" VERBOSE=1 -j8
 ```
 In the same folder, create "eclipsemake-tests" with `run_tests` appended to the `make` command, so it looks like this:
 ```
 #!/bin/bash
 
-source /opt/ros/hydro/setup.bash
+source /opt/ros/indigo/setup.bash
 make "$@" VERBOSE=1 -j8 run_tests
 ```
 If you're running Eclipse on a virtual machine you may want to replace '-j8' with '-j1' to save memory. To make both files executable, run `sudo chmod +x /usr/local/bin/eclipsemake*`
