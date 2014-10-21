@@ -9,7 +9,7 @@ We ensure the basic level of integrity by [automatically building](Build-Server)
 We use [gtest](https://code.google.com/p/googletest/wiki/Documentation) (install from Ubuntu packages) for unit tests. In [catkin](https://github.com/ethz-asl/programming_guidelines/wiki#the-catkin-build-system) and [catkin simple](Catkin-Simple), google-tests can be simply added as follows:
 ```
 catkin_add_gtest(test_xyz test/xyz-test.cc)
-target_link_libraries(test_xyz gtest)
+target_link_libraries(test_xyz <project libraries>)
 ```
 If you use [catkin build](Catkin-Command-Line-Tools), you can build and run unit tests as follows:
 ```
