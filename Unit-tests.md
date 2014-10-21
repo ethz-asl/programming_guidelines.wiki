@@ -11,6 +11,14 @@ We use [gtest](https://code.google.com/p/googletest/wiki/Documentation) (install
 catkin_add_gtest(test_xyz test/xyz-test.cc)
 target_link_libraries(test_xyz gtest)
 ```
+If you use [catkin build](Catkin-Command-Line-Tools), you can build and run unit tests as follows:
+```
+cd catkin_ws/build/<project>
+make tests
+make run_tests
+make run_tests_<project>_gtest_test_xyz
+```
+Use the latter to only run the specified test.
 
 ## Naming convention
 
