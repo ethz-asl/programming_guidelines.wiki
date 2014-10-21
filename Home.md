@@ -1,10 +1,11 @@
 ### Efficient programming and usability of the resulting software
 - [Libraries often used at the Autonomous Systems Lab](Description-of-basic-cpp-libraries)
-- [Styleguide used a the Autonomous Systems Lab](Cpp-Coding-Style-Guidelines)
+- [Styleguide used at the Autonomous Systems Lab](Cpp-Coding-Style-Guidelines)
 - [Auto formatter for this style-guide](Code-formatter)
 - [How to profile code](Profiling-Code)
 - [Code-review process](Code-review-process)
-- [Build-server and continuous integration tests](Build-Server)
+- [Unit tests](Unit-tests)
+- [Build server](Build-Server)
 
 ### The Catkin Build System
 #### Getting started and building packages
