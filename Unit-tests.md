@@ -29,3 +29,5 @@ Use the latter to only run the specified test.
 * For fixtures that are shared between different test files, use the suffix `Fixture` instead.
 
 ## Eigen checks
+
+Consider [Eigen checks](https://github.com/ethz-asl/eigen_checks) if you are comparing Eigen objects and for a macro for `main()`.
