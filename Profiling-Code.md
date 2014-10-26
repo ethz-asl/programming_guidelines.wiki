@@ -111,10 +111,10 @@ Finally, generate the call-graph pdf:
 
 **Ubuntu**
 ```bash
-pprof --gv my_executable /tmp/profile.0001.heap > my_executable_heap_profiling.pdf
+pprof --pdf my_executable /tmp/profile.0001.heap > my_executable_heap_profiling.pdf
 ```
 **OSX**
 ```
-pprof --gv my_executable /tmp/profile.0001.heap > my_executable_heap_profiling.pdf
+pprof --pdf my_executable /tmp/profile.0001.heap > my_executable_heap_profiling.pdf
 ```
 Depending on your [settings](https://google-perftools.googlecode.com/svn/trunk/doc/heapprofile.html) you will get many *.heap files that are creating during the lifetime of your application.
