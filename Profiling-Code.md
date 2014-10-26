@@ -14,6 +14,7 @@ sudo apt-get install google-perftools graphviz
 brew install google-perftools graphviz
 ```
 
+###CPU Profiling
 Then when you run your code, you need to define CPUPROFILE and LD_PRELOAD
 
 **Ubuntu**
@@ -91,4 +92,29 @@ c) Overall time of all calls.
 d) Mean time of a call.  
 e) Std-dev of the times.  
 f) Min time of a call.  
-g) Max time of a call.  
+g) Max time of a call.
+
+
+### Memory profiling
+Then when you run your code, you need to define CPUPROFILE and LD_PRELOAD
+
+**Ubuntu**
+```bash
+HEAPPROFILE=/tmp/mybin.hprof LD_PRELOAD=/usr/lib/libtcmalloc.so ./my_executable
+```
+**OSX**
+```bash
+HEAPPROFILE=/tmp/mybin.hprof DYLD_INSERT_LIBRARIES=/usr/local/Cellar/google-perftools/2.1/lib/libtcmalloc.dylib ./my_executable
+```
+
+Finally, generate the call-graph pdf:
+
+**Ubuntu**
+```bash
+pprof --gv my_executable /tmp/profile.0001.heap > my_executable_heap_profiling.pdf
+```
+**OSX**
+```
+pprof --gv my_executable /tmp/profile.0001.heap > my_executable_heap_profiling.pdf
+```
+Depending on your [settings](https://google-perftools.googlecode.com/svn/trunk/doc/heapprofile.html) you will get many *.heap files that are creating during the lifetime of your application.
