@@ -100,7 +100,7 @@ Then when you run your code, you need to define CPUPROFILE and LD_PRELOAD
 
 **Ubuntu**
 ```bash
-HEAPPROFILE=/tmp/mybin.hprof LD_PRELOAD=/usr/lib/libtcmalloc.so ./my_executable
+HEAPPROFILE=/tmp/mybin.hprof LD_PRELOAD=/usr/lib/libtcmalloc.so.4 ./my_executable
 ```
 **OSX**
 ```bash
