@@ -111,7 +111,7 @@ Finally, generate the call-graph pdf:
 
 **Ubuntu**
 ```bash
-pprof --pdf my_executable /tmp/profile.0001.heap > my_executable_heap_profiling.pdf
+google-pprof --pdf my_executable /tmp/profile.0001.heap > my_executable_heap_profiling.pdf
 ```
 **OSX**
 ```
