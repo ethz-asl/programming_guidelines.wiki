@@ -1,7 +1,12 @@
-Forked from http://geosoft.no/development/cppstyle.html on July 5, 2012
-Version 4.9, January 2011
+## Prefer using the Google style-guide 
 
-Merged with the Google style-guide [Google style guide](http://google-styleguide.googlecode.com/svn/trunk/cppguide.xml) on May 6, 2013
+[Google style guide](http://google-styleguide.googlecode.com/svn/trunk/cppguide.xml)
+It is short, well explained and widely used.
+
+
+
+
+### Formerly we used the following style guide:
 
 Geotechnical Software Services &copy; 1996 - 2011
 
