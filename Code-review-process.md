@@ -7,7 +7,7 @@ Switch to a new branch away from master. e.g.
 
 Work on your changes, try to keep them concise. 
 * Try to not commit code that does not build.
-* < 1000 lines per change-list.
+* < 500 lines per change-list.
 * Commit liberally.
 
 Test and verify your changes.
