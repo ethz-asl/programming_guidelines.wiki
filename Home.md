@@ -41,6 +41,6 @@ Nice and easy to understand tutorials to get started with ROS for beginners can 
 * A good starting point is the website http://answers.ros.org
 
 ### Eclipse IDE
-- [Eclipse C++11](Eclipse-C++11)
+- [Eclipse C++11](Eclipse-C---11)
 - [Eclipse Increase Heap Size](Eclipse-Increase-Heap-Size)
 - [Eclipse Remote Project (SSH)](Eclipse-Remote-Project)
