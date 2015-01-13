@@ -25,7 +25,7 @@
 - [Catkin Command Line Tools (fast parallel catkin)](Catkin-Command-Line-Tools)
 
 #### IDE integration
-- [Eclipse](Catkin-Eclipse)
+- [Eclipse](Catkin-Eclipse) (see other Eclipse guidelines below)
 
 
 ### Other tools for efficient development
@@ -43,3 +43,4 @@ Nice and easy to understand tutorials to get started with ROS for beginners can 
 ### Eclipse IDE
 - [Eclipse C++11](Eclipse-C++11)
 - [Eclipse Increase Heap Size](Eclipse-Increase-Heap-Size)
+- [Eclipse Remote Project (SSH)](Eclipse-Remote-Project)
