@@ -26,7 +26,7 @@
 
 #### IDE integration
 - [Eclipse](Catkin-Eclipse)
-- [Eclipse Increase Heap Size](Eclipse-Increase-Heap-Size)
+
 
 ### Other tools for efficient development
 - [CCache a fast compiler cache](http://manpages.ubuntu.com/manpages/intrepid/man1/ccache.1.html)
@@ -37,5 +37,9 @@ Nice and easy to understand tutorials to get started with ROS for beginners can 
 * [A Gentle Introduction to Catkin](http://jbohren.com/articles/gentle-catkin-intro/)
 * [Building Modular ROS Packages](http://jbohren.com/articles/modular-ros-packages/)
 
-### Solving Problems:
+#### Solving Problems:
 * A good starting point is the website http://answers.ros.org
+
+### Eclipse IDE
+- [Eclipse C++11](Eclipse-C++11)
+- [Eclipse Increase Heap Size](Eclipse-Increase-Heap-Size)
