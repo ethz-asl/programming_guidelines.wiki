@@ -31,11 +31,15 @@
 ### Other tools for efficient development
 - [CCache a fast compiler cache](http://manpages.ubuntu.com/manpages/intrepid/man1/ccache.1.html)
 
-### The robot operating system ROS
+### The Robot Operating System (ROS)
 Nice and easy to understand tutorials to get started with ROS for beginners can be found here:
-* [ROS C++ Hello World (The Simplest ROS Tutorial)](http://jbohren.com/articles/roscpp-hello-world)
-* [A Gentle Introduction to Catkin](http://jbohren.com/articles/gentle-catkin-intro/)
-* [Building Modular ROS Packages](http://jbohren.com/articles/modular-ros-packages/)
+- [ROS Tutorials](http://wiki.ros.org/ROS/Tutorials)
+- [ROS C++ Hello World (The Simplest ROS Tutorial)](http://jbohren.com/articles/roscpp-hello-world)
+- [A Gentle Introduction to Catkin](http://jbohren.com/articles/gentle-catkin-intro/)
+- [Building Modular ROS Packages](http://jbohren.com/articles/modular-ros-packages/)
+
+#### Books:
+- [A Gentle Introduction to ROS (Jason M. O'Kane)](http://www.cse.sc.edu/~jokane/agitr/)
 
 #### Solving Problems:
 * A good starting point is the website http://answers.ros.org
