@@ -38,6 +38,10 @@ Nice and easy to understand tutorials to get started with ROS for beginners can 
 - [A Gentle Introduction to Catkin](http://jbohren.com/articles/gentle-catkin-intro/)
 - [Building Modular ROS Packages](http://jbohren.com/articles/modular-ros-packages/)
 
+### Guidelines
+General guidelines, tipps, and best practices (at the ASL) are documented here:
+- [ROS Best Practices](https://github.com/ethz-asl/ros_best_practices/wiki)
+
 #### Books:
 - [A Gentle Introduction to ROS (Jason M. O'Kane)](http://www.cse.sc.edu/~jokane/agitr/)
 
