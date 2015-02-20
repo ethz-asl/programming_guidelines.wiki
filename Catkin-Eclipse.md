@@ -54,6 +54,16 @@ At this point you should probably make sure that git ignores the eclipse configu
 .settings
 ```
 
+## Do it automatically based on project file templates : eclipsify
+The project https://github.com/ethz-asl/eclipsify/ tries to get rid of the manual work by providing templates for project configuration files and instantiate them for your catkin projects.
+
+Features:
+* Create eclipse CDT project configuration files based on some understanding of the catkin workspace layout
+* Adding the new project to your workspace configuration.
+* User provided (partial) templates
+
+It is not yet fully mature. For current limitations see https://github.com/ethz-asl/eclipsify/issues.
+
 ## Copy settings from one project to another (fresh one)
 You can use the experimental https://github.com/ethz-asl/programming_guidelines/blob/master/eclipse-tools/eclipseProjectMigrator to copy eclipse project settings (stored in the files above) among projects of a common catkin workspace (!). 
 To copy from project A to project B (possibly creating B) to save the manual project setup above for B just use :   
