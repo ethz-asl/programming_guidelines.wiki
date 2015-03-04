@@ -542,7 +542,8 @@ if (isDone){       // NOT: if (isDone) doCleanup();
 }
 ```
 This is for debugging purposes. When writing on a single line, it is not apparent whether the test is really true or not.
-64. Executable statements in conditionals must be avoided.
+
+###64. Executable statements in conditionals must be avoided.
 ```c++
 File* fileHandle = open(fileName, "w");
 if (!fileHandle) {
