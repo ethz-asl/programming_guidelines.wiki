@@ -117,4 +117,4 @@ google-pprof --pdf my_executable /tmp/profile.0001.heap > my_executable_heap_pro
 ```
 pprof --pdf my_executable /tmp/profile.0001.heap > my_executable_heap_profiling.pdf
 ```
-Depending on your [settings](https://google-perftools.googlecode.com/svn/trunk/doc/heapprofile.html) you will get many *.heap files that are creating during the lifetime of your application.
+Depending on your [settings](https://google-perftools.googlecode.com/svn/trunk/doc/heapprofile.html) you will get many *.heap files that are created during the lifetime of your application.
