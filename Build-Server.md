@@ -1,5 +1,5 @@
 ##Continuous integration and the build-server
-Continuous integration (CI) is the practice, of building a repository several times a day, checking that there are no compilation errors and [test failures](Unit-tests). Additionally before any commit is merged to the master, it must build successfully on the build-server. (This is part of a code-review / build-test, see below).
+Continuous integration (CI) is the practice of building a repository several times a day, checking that there are no compilation errors and [test failures](Unit-tests). Additionally before any commit is merged to the master, it must build successfully on the build-server. (This is part of a code-review / build-test, see below).
 
 ### Code review and automatic pull-request building
 All code that is merged to master from a feature branch should be proposed by issuing a pull-request. The code should then be reviewed by a collaborator to catch bugs and inefficient implementations. At the time a pull-request is opened the build-server will automatically start a build. The result of this build is reported back to github where the pull-request status is updated accordingly (see below for more  explanations).
