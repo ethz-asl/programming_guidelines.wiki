@@ -6,7 +6,7 @@ Switch to a new branch away from master. e.g.
 <code>git checkout -b feature/map_database_serialization</code>
 
 Work on your changes, try to keep them concise. 
-* Try to not commit code that does not build.
+* Do not commit code that does not build.
 * < 500 lines per change-list.
 * Commit liberally.
 
