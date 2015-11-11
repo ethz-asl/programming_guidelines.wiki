@@ -58,9 +58,9 @@ On the other hand, new and inexperienced programmers normally use a style guide 
 Line, SavingsAccount
 ```
 Common practice in the C++ development community.
-### 4. Variable names must be in mixed case starting with lower case.
+### 4. Variable names must be all lower-case with underscores separating words.
 ```c++
-line, savingsAccount
+line, savings_account
 ```
 Common practice in the C++ development community. Makes variables easy to distinguish from types, and effectively resolves potential naming collision as in the declaration Line line;
 ### 5. Named constants (including enumeration values) must be all uppercase using underscore to separate words. [Discussion](https://github.com/ethz-asl/programming_styleguide/issues/1)
