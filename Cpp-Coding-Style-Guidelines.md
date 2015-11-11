@@ -1,3 +1,5 @@
+# NOTE: WE NO LONGER USE THIS GUIDE! Use the [Google style guide](http://google-styleguide.googlecode.com/svn/trunk/cppguide.xml) Instead! 
+
 ## Prefer using the Google style-guide 
 
 [Google style guide](http://google-styleguide.googlecode.com/svn/trunk/cppguide.xml)
