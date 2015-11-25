@@ -21,8 +21,6 @@ cd <YOUR_QTCREATOR_INSTALL_DIR>
 2. For the build location, select your package location in `catkin_ws/build`
 3. Run CMake with arguments `-DCMAKE_BUILD_TYPE=Release`
 
-## Tips and tricks
-
 ### Headers not shown at first
 
 Since the files shown in project view are only CMake dependencies, the headers will not show up at first. Add them by adding the following to the CMakeLists, then right-click the project and `Run CMake` with `-DCMAKE_BUILD_TYPE=Release` again:
@@ -33,6 +31,8 @@ Since the files shown in project view are only CMake dependencies, the headers w
 FILE(GLOB_RECURSE LibFiles "include/*")
 add_custom_target(headers SOURCES ${LibFiles})
 ```
+
+## Tips and tricks
 
 ### Adding new files to the project
 
