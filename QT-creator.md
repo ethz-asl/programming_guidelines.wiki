@@ -38,9 +38,14 @@ add_custom_target(headers SOURCES ${LibFiles})
 
 This is unfortunately a bit more tedious than with eclipse, since the project view is constraint by CMake. Currently, I add files with `File -> New File or Project -> C++ -> header / source`, then add the source to CMakeLists, then re-run CMake.
 
-### Misc
+### Keyboard shortcuts
 
 ```
 F2: Find definition of expression under the cursor
 F4: Source/Header switch
+Ctrl + B: Build active project
 ```
+
+### Pretty colors
+
+Follow the instructions at: https://github.com/procedural/qtcreator-themes 
