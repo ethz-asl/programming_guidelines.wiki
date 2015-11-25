@@ -26,6 +26,7 @@
 
 #### IDE integration
 - [Eclipse](Catkin-Eclipse) (see other Eclipse guidelines below)
+- [QT creator](QT-creator)
 
 
 ### Other tools for efficient development
