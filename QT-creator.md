@@ -34,6 +34,10 @@ add_custom_target(headers SOURCES ${LibFiles})
 
 ## Tips and tricks
 
+### Parallel build
+
+To enable parallel build, go to the `Projects` tab (very left), and in your projects under `Build & Run` click `Details` in the `Make` build step. Add `-j8` as additional argument.
+
 ### Adding new files to the project
 
 This is unfortunately a bit more tedious than with eclipse, since the project view is constraint by CMake. Currently, I add files with `File -> New File or Project -> C++ -> header / source`, then add the source to CMakeLists, then re-run CMake.
