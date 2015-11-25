@@ -19,11 +19,11 @@ cd <YOUR_QTCREATOR_INSTALL_DIR>
 
 1. File -> Open File or Project -> navigate to and open the CMakeLists of your package in `catkin_ws/src`
 2. For the build location, select your package location in `catkin_ws/build`
-3. Run CMake with arguments `-DCMAKE_BUILD_TYPE=Release`
+3. Run CMake. If you run cmake the first time you might want to run it with arguments `-DCMAKE_BUILD_TYPE=Release` (e.g. multiagent-mapping is too slow otherwise)
 
 ### Headers not shown at first
 
-Since the files shown in project view are only CMake dependencies, the headers will not show up at first. Add them by adding the following to the CMakeLists, then right-click the project and `Run CMake` with `-DCMAKE_BUILD_TYPE=Release` again:
+Since the files shown in project view are only CMake dependencies, the headers will not show up at first. Add them by adding the following to the CMakeLists, then right-click the project and `Run CMake` again:
 ```CMake
 #############
 # QTCREATOR #
