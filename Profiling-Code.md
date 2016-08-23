@@ -43,6 +43,25 @@ The call graph then looks like:
 ![](http://google-perftools.googlecode.com/svn/trunk/doc/pprof-test.gif)
 ***
 
+**CPU Profiling with ROS on Ubuntu**
+
+Profiling with as roslaunch is easy, since all subprocesses get captured automatically.
+
+First, run roslaunch with the profiler:
+```
+env CPUPROFILE=/tmp/my_executable.prof LD_PRELOAD=/usr/lib/libprofiler.so.0 roslaunch dvs_tracking slam_ros.launch
+```
+
+Second, find out the PID of the node you want to profile.
+It is printed with every _LOG(INFO)_ command.
+
+Finally, generate the PDF call graph (replace PATH_TO_EXECUTABLE and PID):
+```
+google-pprof --pdf /home/odroid/catkin_ws/devel/lib/PATH_TO_EXECUTABLE  /tmp/my_executable.prof_PID > profile.pdf
+```
+
+***
+
 Other useful variables:
 ```
 CPUPROFILE_FREQUENCY=x
