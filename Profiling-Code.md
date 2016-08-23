@@ -60,6 +60,8 @@ Finally, generate the PDF call graph (replace PATH_TO_EXECUTABLE and PID):
 google-pprof --pdf /home/odroid/catkin_ws/devel/lib/PATH_TO_EXECUTABLE  /tmp/my_executable.prof_PID > profile.pdf
 ```
 
+**Warning:** Your node has to shut down properly in order to write the profile to disk. If it doesn't, the profile could be empty.
+
 ***
 
 Other useful variables:
