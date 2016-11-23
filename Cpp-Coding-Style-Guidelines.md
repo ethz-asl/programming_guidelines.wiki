@@ -1,8 +1,8 @@
-# NOTE: WE NO LONGER USE THIS GUIDE! Use the [Google style guide](http://google-styleguide.googlecode.com/svn/trunk/cppguide.xml) Instead! 
+# NOTE: WE NO LONGER USE THIS GUIDE! Use the [Google style guide](https://google.github.io/styleguide/cppguide.html) Instead! 
 
 ## Prefer using the Google style-guide 
 
-[Google style guide](http://google-styleguide.googlecode.com/svn/trunk/cppguide.xml)
+[Google style guide](https://google.github.io/styleguide/cppguide.html)
 It is short, well explained and widely used.
 
 
