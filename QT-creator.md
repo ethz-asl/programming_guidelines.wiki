@@ -14,6 +14,25 @@ cd <YOUR_QTCREATOR_INSTALL_DIR>
 . ~/catkin_ws/devel/setup.bash
 ./bin/qtcreator
 ```
+Alternative solution would be to add `source ~/catkin_ws/devel/setup.bash` to the end of 
+
+3. Edit Qt desktop file so that it doesn't have to be launched from terminal every time [[http://wiki.ros.org/IDEs#QtCreator][source]]
+
+```bash
+$ cat /usr/share/applications/DigiaQt-qtcreator-community.desktop
+[Desktop Entry]
+Type=Application
+Exec=bash -i -c /opt/Qt5.7.0/Tools/QtCreator/bin/qtcreator
+Name=Qt Creator (Community)
+GenericName=The IDE of choice for Qt development.
+Icon=QtProject-qtcreator
+Terminal=false
+Categories=Development;IDE;Qt;
+MimeType=text/x-c++src;text/x-c++hdr;text/x-xsrc;application/x-designer;application/vnd.qt.qmakeprofile;application/vnd.qt.xml.resource;text/x-qml;text/x-qt.qml;text/x-qt.qbs;
+```
+You should not try to generate this file yourself, but rather modify the file that was created when you installed QtCreator. Normally in Ubuntu, this file resides in /usr/share/applications if you did a system wide installation or in ~/.local/share/applications if you installed it only for your user. Use this standard QtCreator desktop file, and in the Exec line add bash -i -c. This will run your QtCreator in a shell which should source all required setup.bash files of your ros installation and workspace. More about desktop files and their locations for Ubuntu can be found here. Note also that the same trick can be used with eclipse.
+
+
 
 ## Opening catkin packages (remember to source devel/setup.bash)
 
