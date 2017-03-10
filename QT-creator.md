@@ -8,13 +8,14 @@
 ## Downloading and launching
 
 1. Download and install the latest QT creator from https://www.qt.io/download-open-source/ (QT creator downloads almost at the bottom) 
-2. You need to launch QT creator with your workspace environment sourced, no idea if unity buttons can be automated to do that:
+2. You need to launch QT creator with your workspace environment sourced, no idea if unity buttons can be automated to do that: 
 ```bash
 cd <YOUR_QTCREATOR_INSTALL_DIR>
 . ~/catkin_ws/devel/setup.bash
 ./bin/qtcreator
 ``` 
-   Alternative solution would be to add `source ~/catkin_ws/devel/setup.bash` to the end of ~/.bashrc.
+(Alternative solution would be to add `source ~/catkin_ws/devel/setup.bash` to the end of ~/.bashrc.)
+
 3. Edit Qt desktop file so that it doesn't have to be launched from terminal every time (more info - http://wiki.ros.org/IDEs#QtCreator)
 
 ```bash
