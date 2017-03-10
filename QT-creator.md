@@ -15,7 +15,6 @@ cd <YOUR_QTCREATOR_INSTALL_DIR>
 ./bin/qtcreator
 ```
 * Alternative solution would be to add `source ~/catkin_ws/devel/setup.bash` to the end of ~/.bashrc
-
 3. Edit Qt desktop file so that it doesn't have to be launched from terminal every time (more info - http://wiki.ros.org/IDEs#QtCreator)
 
 ```bash
