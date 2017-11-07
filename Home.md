@@ -16,7 +16,7 @@
 
 #### Catkin and python modules
 - [Adding python C++ bindings to your catkin package](https://github.com/ethz-asl/programming_guidelines/wiki/Adding-python-bindings-to-your-cpp-catkin-package)
-- [Catkin and python](http://docs.ros.org/groovy/api/catkin/html/howto/installing_python.html)
+- [Catkin and python](http://docs.ros.org/api/catkin/html/howto/format2/installing_python.html)
 - [Catkin python module installation](http://wiki.ros.org/catkin/CMakeLists.txt#Optional_Step:_Specifying_Installable_Targets)
 
 #### Catkin simple and catkin build
