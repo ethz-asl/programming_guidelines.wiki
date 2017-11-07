@@ -25,7 +25,7 @@
 - [Catkin Command Line Tools (fast parallel catkin)](Catkin-Command-Line-Tools)
 
 #### IDE integration
-- [Eclipse](Catkin-Eclipse) (see other Eclipse guidelines below)
+- [Eclipse](Catkin-Eclipse) (see additional Eclipse guidelines below)
 - [QT creator](QT-creator)
 
 
@@ -40,7 +40,7 @@ Nice and easy to understand tutorials to get started with ROS for beginners can 
 - [Building Modular ROS Packages](http://jbohren.com/articles/modular-ros-packages/)
 
 ### Guidelines
-General guidelines, tipps, and best practices (at the ASL) are documented here:
+General guidelines, tips, and best practices (at the ASL) are documented here:
 - [ROS Best Practices](https://github.com/ethz-asl/ros_best_practices/wiki)
 
 #### Books:
