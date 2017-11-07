@@ -35,7 +35,7 @@
 ### The Robot Operating System (ROS)
 Nice and easy to understand tutorials to get started with ROS for beginners can be found here:
 - [ROS Tutorials](http://wiki.ros.org/ROS/Tutorials)
-- [ROS C++ Hello World (The Simplest ROS Tutorial)](http://jbohren.com/articles/roscpp-hello-world)
+- [ROS C++ Hello World (The Simplest ROS Tutorial)](http://lsi.vc.ehu.es/pablogn/investig/ROS/ROScpp.pdf)
 - [A Gentle Introduction to Catkin](http://jbohren.com/articles/gentle-catkin-intro/)
 - [Building Modular ROS Packages](http://jbohren.com/articles/modular-ros-packages/)
 
