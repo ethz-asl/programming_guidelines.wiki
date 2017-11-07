@@ -21,7 +21,7 @@
 
 #### Catkin simple and catkin build
 - [Catkin simple](Catkin-Simple)
-- [Catkin Simple solutions to common issues](Solutions to common issues)
+- [Catkin Simple solutions to common issues](Solutions-to-common-issues)
 - [Catkin Command Line Tools (fast parallel catkin)](Catkin-Command-Line-Tools)
 
 #### IDE integration
