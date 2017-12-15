@@ -1,6 +1,6 @@
 ### GProf: non intrusive overall timing.
 
-Official doc with information about how to interpret the output: http://google-perftools.googlecode.com/svn/trunk/doc/cpuprofile.html
+Official doc with information about how to interpret the output: [https://github.com/gperftools/gperftools/blob/master/docs/cpuprofile.html](https://github.com/gperftools/gperftools/blob/master/docs/cpuprofile.html)
 
 #### Short documentation:
 Install google performance tools:
@@ -138,4 +138,4 @@ google-pprof --pdf my_executable /tmp/profile.0001.heap > my_executable_heap_pro
 ```
 pprof --pdf my_executable /tmp/profile.0001.heap > my_executable_heap_profiling.pdf
 ```
-Depending on your [settings](https://google-perftools.googlecode.com/svn/trunk/doc/heapprofile.html) you will get many *.heap files that are created during the lifetime of your application.
+Depending on your [settings](https://github.com/gperftools/gperftools/blob/master/docs/heapprofile.html) you will get many *.heap files that are created during the lifetime of your application.
