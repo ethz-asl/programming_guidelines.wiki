@@ -10,7 +10,7 @@ Install google performance tools:
 sudo apt-get install google-perftools graphviz
 ```
 **OSX**
-Up-to-date instructions can be found [here](https://stackoverflow.com/questions/22623934/how-to-install-gprof-on-os-x/49662636#49662636).
+Newer (2018) instructions can be found [here](https://stackoverflow.com/questions/22623934/how-to-install-gprof-on-os-x/49662636#49662636).
 ```bash
 brew install google-perftools graphviz
 ```
