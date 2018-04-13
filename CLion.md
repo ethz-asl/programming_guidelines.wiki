@@ -10,7 +10,7 @@ In the end it's a matter of choice, but if you need justification:
 * Works very good with Python, too (PyCharm is integrated)
 * Very good out-of-the box git integration
 
-## Downloading and launching
+## Initial set-up
 
 1. Download and install the latest CLion from jetbrains
 2. You need to launch CLion with your workspace environment sourced;
@@ -73,6 +73,10 @@ TODO
 
 Since you can only open one project per window every time, which is annoying,
 you can use a meta CMakeLists.txt that will recursively build all packages, which in turns make CLion opens your whole catkin workspace as one project.
+
+TODO: Link to meta CMakeLists.txt
+
+Note that if you add more packages, you have to manually reload the project.
 
 Caveat: Your workspace has to contain only catkin packages.
 Solution: If you have non-catkin packages, create a separate catkin workspace, say catkin_ws_base, put the non catkin packages there, and then extend from that (catkin config --extend catkin_ws_base). Now everything should be working.
