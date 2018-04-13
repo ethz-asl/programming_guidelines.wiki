@@ -25,7 +25,7 @@ Then you can edit CLion desktop file so that it doesn't have to be launched from
 The following example changes it for one user, if you have installed the desktop file for all, you have to edit /usr/share/applications/jetbrains-clion.desktop. If neither File exists, open up Clion and hit *Tools > Create Desktop Entry* first.
 
 ```bash
-$ vi ~/share/applications/jetbrains-clion.desktop
+$ vi ~/.local/share/applications/jetbrains-clion.desktop
 [Desktop Entry]
 Version=1.0
 Type=Application
