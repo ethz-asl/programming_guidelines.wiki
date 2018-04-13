@@ -15,9 +15,8 @@ In the end it's a matter of choice, but if you need justification:
 1. Download and install the latest CLion from jetbrains
 2. You need to launch CLion with your workspace environment sourced;
 ```bash
-cd <YOUR_JETBRAINS_INSTALL_DIR>
-. ~/catkin_ws/devel/setup.bash
-./bin/qtcreator
+source ~/catkin_ws/devel/setup.bash
+sh <YOUR_JETBRAINS_INSTALL_DIR>/bin/clion.sh
 ``` 
 
 
@@ -42,8 +41,10 @@ StartupWMClass=jetbrains-clion
 
 ## Opening catkin packages (remember to source devel/setup.bash)
 
+File > Open
+Select the CMakeLists.txt and open as Project (or open the folder containing CMakeLists.txt)
 
-### Headers not shown at first
+## Headers not shown at first
 
 QT-Creator users have come up with a fix, which is copy pasted below:
 
@@ -55,6 +56,8 @@ Since the files shown in project view are only CMake dependencies, the headers w
 FILE(GLOB_RECURSE LibFiles "include/*")
 add_custom_target(headers SOURCES ${LibFiles})
 ```
+
+## Tips & Tricks
 
 ### Solarized colorscheme
 Arguably one of the best color schemes:
