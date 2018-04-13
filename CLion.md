@@ -13,36 +13,39 @@ In the end it's a matter of choice, but if you need justification:
 ## Downloading and launching
 
 1. Download and install the latest CLion from jetbrains
-2. You need to launch CLion with your workspace environment sourced, no idea if unity buttons can be automated to do that: 
+2. You need to launch CLion with your workspace environment sourced;
 ```bash
 cd <YOUR_JETBRAINS_INSTALL_DIR>
 . ~/catkin_ws/devel/setup.bash
 ./bin/qtcreator
 ``` 
-(Alternative solution would be to add `source ~/catkin_ws/devel/setup.bash` to the end of ~/.bashrc.)
 
-3. Edit Qt desktop file so that it doesn't have to be launched from terminal every time (more info - http://wiki.ros.org/IDEs#QtCreator)
+
+3. Alternative solution would be to add `source ~/catkin_ws/devel/setup.bash` to the end of ~/.bashrc.
+Then you can edit CLion desktop file so that it doesn't have to be launched from terminal every time.
+The following example changes it for one user, if you have installed the desktop file for all, you have to edit /usr/share/applications/jetbrains-clion.desktop. If neither File exists, open up Clion and hit *Tools > Create Desktop Entry* first.
 
 ```bash
-$ cat /usr/share/applications/DigiaQt-qtcreator-community.desktop
+$ vi ~/share/applications/jetbrains-clion.desktop
 [Desktop Entry]
+Version=1.0
 Type=Application
-Exec=bash -i -c /opt/Qt5.7.0/Tools/QtCreator/bin/qtcreator
-Name=Qt Creator (Community)
-GenericName=The IDE of choice for Qt development.
-Icon=QtProject-qtcreator
+Name=CLion
+Icon=/opt/clion-2017.3/bin/clion.svg
+Exec="bash -i -c /opt/clion-2017.3/bin/clion.sh" %f
+Comment=The Drive to Develop
+Categories=Development;IDE;
 Terminal=false
-Categories=Development;IDE;Qt;
-MimeType=text/x-c++src;text/x-c++hdr;text/x-xsrc;application/x-designer;application/vnd.qt.qmakeprofile;application/vnd.qt.xml.resource;text/x-qml;text/x-qt.qml;text/x-qt.qbs;
+StartupWMClass=jetbrains-clion
 ```
-You should not try to generate this file yourself, but rather modify the file that was created when you installed QtCreator. Normally in Ubuntu, this file resides in /usr/share/applications if you did a system wide installation or in ~/.local/share/applications if you installed it only for your user. Use this standard QtCreator desktop file, and in the Exec line add bash -i -c. This will run your QtCreator in a shell which should source all required setup.bash files of your ros installation and workspace. More about desktop files and their locations for Ubuntu can be found here. Note also that the same trick can be used with eclipse.
-
 
 
 ## Opening catkin packages (remember to source devel/setup.bash)
 
 
 ### Headers not shown at first
+
+QT-Creator users have come up with a fix, which is copy pasted below:
 
 Since the files shown in project view are only CMake dependencies, the headers will not show up at first. Add them by adding the following to the CMakeLists, then right-click the project and `Run CMake` again:
 ```CMake
@@ -59,4 +62,14 @@ Arguably one of the best color schemes:
 TODO
 
 ### Google Code-Style
+If you want to use consistent C++ formatting use Google Code-Style:
 
+TODO
+
+### One big project instead of many small projects
+
+Since you can only open one project per window every time, which is annoying,
+you can use a meta CMakeLists.txt that will recursively build all packages, which in turns make CLion opens your whole catkin workspace as one project.
+
+Caveat: Your workspace has to contain only catkin packages.
+Solution: If you have non-catkin packages, create a separate catkin workspace, say catkin_ws_base, put the non catkin packages there, and then extend from that (catkin config --extend catkin_ws_base). Now everything should be working.
