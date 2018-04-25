@@ -15,7 +15,7 @@ Newer (2018) instructions can be found [here](https://stackoverflow.com/question
 brew install google-perftools graphviz
 ```
 
-###CPU Profiling
+### CPU Profiling
 Then when you run your code, you need to define CPUPROFILE and LD_PRELOAD
 
 **Ubuntu**
