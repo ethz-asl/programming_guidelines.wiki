@@ -26,6 +26,13 @@ CPUPROFILE=/tmp/my_executable.prof LD_PRELOAD=/usr/lib/libprofiler.so.0 ./my_exe
 ```bash
 CPUPROFILE=/tmp/my_executable.prof DYLD_INSERT_LIBRARIES=/usr/local/Cellar/google-perftools/2.1/lib/libprofiler.dylib ./my_executable
 ```
+**Ubuntu 18.04**
+
+In Ubuntu 18.04 `libprofiler.so` is locate at:
+```bash
+/usr/lib/x86_64-linux-gnu/libprofiler.so
+```
+
 
 Finally, generate the call-graph pdf:
 
